@@ -1,18 +1,81 @@
-# React + Vite
+# Realestatein — сайт агентства недвижимости
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Одностраничный многоязычный сайт-каталог объектов недвижимости на React + Vite, с админ-панелью для управления карточками объектов и интерактивной картой.
 
-Currently, two official plugins are available:
+## Возможности
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Каталог объектов недвижимости (виллы/резиденции): Seaside, Metropolitan, Rustic, Aurora, Golden, Velora, Skyline, Evermont и др. — отдельная страница под каждый объект
+- Страницы: Главная, О нас, Объекты (Properties), Услуги, Контакты, вход/регистрация
+- Админ-панель (`/admin`) с созданием, редактированием и удалением карточек объектов (доступна только при `isAdmin`)
+- Мультиязычность: русский, английский, узбекский (`i18next` + `react-i18next`, файлы переводов в `src/locales`)
+- Интерактивная карта с построением маршрутов (`react-leaflet` + `leaflet-routing-machine`)
+- Авторизация/данные через Supabase (`@supabase/supabase-js`)
+- Анимации при скролле (AOS) и переходах (Framer Motion), слайдеры (Swiper)
+- Форма обратной связи с отправкой уведомлений в Telegram-бот
+- Тёмная/светлая тема
+- Локальный REST-мок API через `json-server` (файл `db.json`) — используется для разработки без реального бэкенда
 
-## React Compiler
+## Технологии
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- **React 19** + **Vite 8** (React Compiler включён)
+- **React Router v7**
+- **Supabase** — БД/авторизация
+- **React Hook Form** — формы
+- **Sass / CSS Modules** — стили
+- **ESLint** — линтинг
 
-Note: This will impact Vite dev & build performances.
+## Структура проекта
 
-## Expanding the ESLint configuration
+```
+Realestatein/
+├── public/              # статика: изображения объектов, иконки, видео
+├── src/
+│   ├── components/      # переиспользуемые компоненты (Nav, Hero, Property_*, Villa_*, Amenities_*, и т.д.)
+│   ├── pages/            # страницы-маршруты (Home, Properties, Admin, Login, Register, страницы объектов)
+│   ├── locales/          # переводы en / ru / uz
+│   ├── App.jsx           # маршрутизация
+│   ├── Context.jsx       # глобальный контекст (тема, isAdmin и т.п.)
+│   ├── supabase.js       # клиент Supabase
+│   └── i18n.js           # настройка i18next
+├── db.json               # мок-данные для json-server
+├── vercel.json            # конфиг деплоя на Vercel (SPA rewrites)
+└── vite.config.js
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Установка и запуск
+
+```bash
+npm install
+
+# Запуск дев-сервера (Vite)
+npm run dev
+
+# Запуск мок-бэкенда (json-server) — по необходимости, в отдельном терминале
+npm run server
+
+# Сборка продакшн-версии
+npm run build
+
+# Предпросмотр собранной версии
+npm run preview
+
+# Линтинг
+npm run lint
+```
+
+Дев-сервер Vite по умолчанию поднимается на `http://localhost:5173`, `json-server` — на `http://localhost:3001`.
+
+## Переменные окружения
+
+Проект использует `.env` со следующими переменными (для отправки заявок в Telegram):
+
+```
+VITE_TOKEN=<токен Telegram-бота>
+VITE_CHAT_ID=<id чата/канала для приёма заявок>
+```
+
+Также для работы Supabase (`src/supabase.js`) потребуются свои переменные с URL проекта и публичным (anon) ключом — проверьте `src/supabase.js` и при необходимости добавьте их в `.env`.
+
+## Деплой
+
+В проекте есть `vercel.json` с rewrite-правилом для корректной работы SPA-роутинга на Vercel — деплой рассчитан на платформу Vercel.
