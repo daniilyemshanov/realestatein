@@ -1,7 +1,7 @@
 import s from "./Nav.module.css";
 import { useContext, useState, useEffect } from "react";
 import { MyContext } from "../Context";
-import { NavLink } from "react-router-dom";
+import { NavLink, useLocation, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
 const Nav = () => {
@@ -43,6 +43,17 @@ const Nav = () => {
     const user = JSON.parse(localStorage.getItem("user"))
     const isAuth = localStorage.getItem("isAuth")
 
+    const location = useLocation();
+    const navigate = useNavigate();
+
+    const goHome = () => {
+        if (location.pathname === "/") {
+            window.location.reload();
+        } else {
+            navigate("/");
+        }
+    };
+
     return (
         <nav className={`${s.nav} ${show ? s.active : s.hidden}`}>
             <div className={s.block}>
@@ -51,6 +62,8 @@ const Nav = () => {
                     className={s.logo}
                     src="/logo-icon.png"
                     alt="Realestatein logo"
+                    onClick={goHome}
+                    style={{ cursor: "pointer" }}
                 />
 
                 <div className={s.links}>
@@ -60,6 +73,12 @@ const Nav = () => {
                             isActive ? `${s.link} ${s.active}` : s.link
                         }
                         to="/"
+                        onClick={(e) => {
+                            if (location.pathname === "/") {
+                                e.preventDefault();
+                                window.location.reload();
+                            }
+                        }}
                     >
                         {t("home")}
                     </NavLink>
