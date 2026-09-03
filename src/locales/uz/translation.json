@@ -87,7 +87,7 @@
     "amenityEighth7": "Polgacha tushadigan panoramali oynalar",
     "amenityEighth8": "Premium maishiy texnika",
     "clientsTitle": "Bizning qadrli mijozlarimiz",
-    "clientsDescription": "realestatein turli sohalardagi mijozlar bilan hamkorlik qilib, ko‘chmas mulk bo‘yicha eng yaxshi yechimlarni taqdim etadi.",
+    "clientsDescription": "Realestatein turli sohalardagi mijozlar bilan hamkorlik qilib, ko‘chmas mulk bo‘yicha eng yaxshi yechimlarni taqdim etadi.",
     "visitWebsite": "Saytga o‘tish",
     "domain": "Yo‘nalish",
     "category": "Kategoriya",
@@ -107,11 +107,11 @@
     "clientCategory3": "Biznes markazlari",
     "clientCategory4": "Shahar qurilishi",
     "clientCategory5": "Premium ofis hududlari",
-    "clientReview1": "realestatein biznesimizni kengaytirish uchun ideal ofis joyini topishda katta yordam berdi.",
-    "clientReview2": "realestatein tufayli brendimiz uchun eng yaxshi savdo joylarini topdik.",
-    "clientReview3": "realestatein professional yondashuvi ofisimizni kengaytirishni tez va qulay qildi.",
-    "clientReview4": "realestatein bizni yuqori qiymatli investitsion imkoniyatlar bilan bog‘ladi va har bosqichda yordam berdi.",
-    "clientReview5": "realestatein bilan premium ofis joylarini topish jarayoni tez, oson va professional tarzda o‘tdi.",
+    "clientReview1": "Realestatein biznesimizni kengaytirish uchun ideal ofis joyini topishda katta yordam berdi.",
+    "clientReview2": "Realestatein tufayli brendimiz uchun eng yaxshi savdo joylarini topdik.",
+    "clientReview3": "Realestatein professional yondashuvi ofisimizni kengaytirishni tez va qulay qildi.",
+    "clientReview4": "Realestatein bizni yuqori qiymatli investitsion imkoniyatlar bilan bog‘ladi va har bosqichda yordam berdi.",
+    "clientReview5": "Realestatein bilan premium ofis joylarini topish jarayoni tez, oson va professional tarzda o‘tdi.",
     "connectTitle": "Orzuingizdagi ko‘chmas mulkni topamiz",
     "connectDescription": "Uy sotib olish, ko‘chmas mulk sotish yoki foydali investitsion loyihalarni izlayapsizmi? Bizning jamoamiz sizga har bir bosqichda yordam beradi.",
     "firstName": "Ism",
@@ -189,7 +189,7 @@
     "experienceText": "Ko‘chmas mulkni stresssiz boshqarish imkoniyatidan foydalaning. Barcha murakkab jarayonlarni biz boshqaramiz.",
     "learnMore": "Batafsil",
     "elevateTitle": "Ko‘chmas mulk tajribangizni yangi darajaga olib chiqing",
-    "elevateText": "realestatein'ga xush kelibsiz — bu yerda sizning ko‘chmas mulk orzularingiz professional yondashuv bilan amalga oshadi. Sizning ehtiyoj va maqsadlaringiz uchun yaratilgan xizmatlarimiz bilan tanishing.",
+    "elevateText": "Realestatein'ga xush kelibsiz — bu yerda sizning ko‘chmas mulk orzularingiz professional yondashuv bilan amalga oshadi. Sizning ehtiyoj va maqsadlaringiz uchun yaratilgan xizmatlarimiz bilan tanishing.",
     "featuredTitle": "O‘xshash ko‘chmas mulklar",
     "featured2Title": "Tanlangan ko‘chmas mulk",
     "featuredText": "Joylashuvi va narxi o‘xshash bo‘lgan boshqa mulklarni ham ko‘rib chiqing.",
@@ -239,7 +239,7 @@
     "property8Bathrooms": "3 hammom",
     "property8Type": "Uy",
     "findTitle": "Orzuingizdagi uyni toping",
-    "findDescription": "realestatein'ga xush kelibsiz — bu yerda orzuingizdagi uy sizni kutmoqda. Bizning premium uylar kolleksiyamizni ko‘rib chiqing va yangi hayot sari qadam tashlang.",
+    "findDescription": "Realestatein'ga xush kelibsiz — bu yerda orzuingizdagi uy sizni kutmoqda. Bizning premium uylar kolleksiyamizni ko‘rib chiqing va yangi hayot sari qadam tashlang.",
     "enterEmail": "Email kiriting",
     "send": "Yuborish",
     "success": "Muvaffaqiyatli!",
@@ -261,9 +261,9 @@
     "closing": "Bitim yakuni",
     "contactForm": "Aloqa formasi",
     "ourOffices": "Ofislarimiz",
-    "getTitle": "realestatein bilan bog‘laning",
-    "getDescription": "realestatein aloqa sahifasiga xush kelibsiz. Biz sizning barcha savollaringiz, takliflaringiz va murojaatlaringizga yordam berishga tayyormiz. Uy sotib olish, sotish yoki investitsiya imkoniyatlarini ko‘rib chiqish uchun biz bilan bog‘laning.",
-    "rights": "@2026 realestatein. Barcha huquqlar himoyalangan.",
+    "getTitle": "Realestatein bilan bog‘laning",
+    "getDescription": "Realestatein aloqa sahifasiga xush kelibsiz. Biz sizning barcha savollaringiz, takliflaringiz va murojaatlaringizga yordam berishga tayyormiz. Uy sotib olish, sotish yoki investitsiya imkoniyatlarini ko‘rib chiqish uchun biz bilan bog‘laning.",
+    "rights": "@2026 Realestatein. Barcha huquqlar himoyalangan.",
     "terms": "Foydalanish shartlari",
     "happenTitle": "Keling, buni amalga oshiraylik",
     "happenDescription": "Orzuingizdagi uy sari birinchi qadamni tashlashga tayyormisiz? Formani to‘ldiring va mutaxassislarimiz sizga eng yaxshi variantni topishga yordam beradi.",
@@ -274,7 +274,7 @@
     "checkboxRequired": "Tasdiqlash kerak",
     "agreePolicy": "Foydalanish shartlari va Maxfiylik siyosatiga roziman",
     "heroTitle1": "Orzuingizdagi",
-    "heroTitle2": "uyni realestatein bilan toping",
+    "heroTitle2": "uyni Realestatein bilan toping",
     "heroSubtitle": "Mukammal uy izlash sayohati shu yerdan boshlanadi. Orzuyingizdagi uyni topish uchun bizning takliflarimizni ko‘rib chiqing.",
     "browseProperties": "Uylarni ko‘rish",
     "happyCustomers": "Mamnun mijozlar",
@@ -283,17 +283,17 @@
     "journeyTitle": "Bizning yo‘limiz",
     "journeyDescription": "Bizning hikoyamiz doimiy o‘sish va rivojlanishdan iborat. Biz katta orzular bilan kichik jamoa sifatida boshladik va oddiydan ustun bo‘lgan ko‘chmas mulk platformasini yaratishga intildik. Yillar davomida biz faoliyatimizni kengaytirdik, kuchli hamkorliklar o‘rnatdik va ko‘plab mijozlarning ishonchini qozondik.",
     "locationsTitle": "Ofislarimizni kashf eting",
-    "locationsDescription": "realestatein sizga turli hududlarda xizmat ko‘rsatadi. Jamoamiz bilan uchrashish, ko‘chmas mulk imkoniyatlarini muhokama qilish yoki oddiy suhbat uchun bizning ofislarimizga tashrif buyurishingiz mumkin.",
+    "locationsDescription": "Realestatein sizga turli hududlarda xizmat ko‘rsatadi. Jamoamiz bilan uchrashish, ko‘chmas mulk imkoniyatlarini muhokama qilish yoki oddiy suhbat uchun bizning ofislarimizga tashrif buyurishingiz mumkin.",
     "all": "Barchasi",
     "regional": "Hududiy",
     "international": "Xalqaro",
     "regionalOffices": "Hududiy ofislar",
     "mainHeadquarters": "Bosh ofis",
-    "regionalReview": "realestatein bir nechta hududlarda faoliyat yuritadi va har bir hudud o‘ziga xos ko‘chmas mulk bozoriga ega. Mahalliy mutaxassislarimiz o‘z bozorlari haqida chuqur bilimga ega.",
-    "headquartersReview": "Bizning bosh ofisimiz realestatein yuragi hisoblanadi. Aynan shu yerda ekspertlarimiz innovatsiyalar va yuqori sifat ustida ishlaydi.",
+    "regionalReview": "Realestatein bir nechta hududlarda faoliyat yuritadi va har bir hudud o‘ziga xos ko‘chmas mulk bozoriga ega. Mahalliy mutaxassislarimiz o‘z bozorlari haqida chuqur bilimga ega.",
+    "headquartersReview": "Bizning bosh ofisimiz Realestatein yuragi hisoblanadi. Aynan shu yerda ekspertlarimiz innovatsiyalar va yuqori sifat ustida ishlaydi.",
     "getDirection": "Yo‘nalishni olish",
-    "navigatingTitle": "realestatein tajribasida yo‘l topish",
-    "navigatingDescription": "realestatein’da biz orzuingizdagi mulkni oson topish va sotib olish uchun sodda jarayon yaratdik. Bu qanday ishlashini bosqichma-bosqich ko‘rib chiqing.",
+    "navigatingTitle": "Realestatein tajribasida yo‘l topish",
+    "navigatingDescription": "Realestatein’da biz orzuingizdagi mulkni oson topish va sotib olish uchun sodda jarayon yaratdik. Bu qanday ishlashini bosqichma-bosqich ko‘rib chiqing.",
     "step01": "1-Bosqich",
     "step02": "2-Bosqich",
     "step03": "3-Bosqich",
@@ -434,15 +434,15 @@
     },
     "f": {
         "title": "Ko‘p so‘raladigan savollar",
-        "subtitle": "realestatein xizmatlari va ko‘chmas mulk jarayoni haqida keng tarqalgan savollarga javoblar.",
+        "subtitle": "Realestatein xizmatlari va ko‘chmas mulk jarayoni haqida keng tarqalgan savollarga javoblar.",
         "items": {
             "q1": {
-                "title": "realestatein’da qanday qilib uy qidiraman?",
+                "title": "Realestatein’da qanday qilib uy qidiraman?",
                 "desc": "Byudjet, joylashuv va turmush tarziga mos mulklarni topish uchun qulay qidiruv vositalaridan foydalaning."
             },
             "q2": {
                 "title": "Uy sotish uchun qanday hujjatlar kerak?",
-                "desc": "realestatein orqali mulkni sotish uchun kerak bo‘ladigan hujjatlar bilan tanishing."
+                "desc": "Realestatein orqali mulkni sotish uchun kerak bo‘ladigan hujjatlar bilan tanishing."
             },
             "q3": {
                 "title": "Agent bilan qanday bog‘lanaman?",
@@ -465,14 +465,14 @@
                 "desc": "Ha, mulk egalari osonlik bilan ijaraga qo‘yishi mumkin."
             },
             "q8": {
-                "title": "realestatein qaysi hududlarda ishlaydi?",
+                "title": "Realestatein qaysi hududlarda ishlaydi?",
                 "desc": "Turli shahar va hududlarda xizmat ko‘rsatamiz."
             }
         }
     },
     "smart": {
         "title": "Aqlli investitsiyalar, to‘g‘ri qarorlar",
-        "subtitle": "Ko‘chmas mulk portfelini yaratish strategik yondashuvni talab qiladi. realestatein sizga to‘g‘ri qarorlar qabul qilishda yordam beradi.",
+        "subtitle": "Ko‘chmas mulk portfelini yaratish strategik yondashuvni talab qiladi. Realestatein sizga to‘g‘ri qarorlar qabul qilishda yordam beradi.",
         "cta": {
             "title": "Investitsiya imkoniyatlaringizni oching",
             "desc": "Mulk boshqaruvi xizmatlarini o‘rganing va murakkab ishlarni bizga qoldiring.",
@@ -498,8 +498,8 @@
         ]
     },
     "team": {
-        "title": "realestatein jamoasi bilan tanishing",
-        "subtitle": "realestatein muvaffaqiyati jamoamizning tajribasi va fidoyiligiga asoslanadi. Ko‘chmas mulk orzularingizni amalga oshirayotgan insonlar bilan tanishing.",
+        "title": "Realestatein jamoasi bilan tanishing",
+        "subtitle": "Realestatein muvaffaqiyati jamoamizning tajribasi va fidoyiligiga asoslanadi. Ko‘chmas mulk orzularingizni amalga oshirayotgan insonlar bilan tanishing.",
         "items": [
             {
                 "name": "Max Mitchell",
@@ -525,7 +525,7 @@
     },
     "unlock": {
         "title": "Mulk qiymatini oching",
-        "description": "Mulkni sotish foydali va qulay tajriba bo‘lishi kerak, realestatein esa aynan shuni ta’minlaydi. Bizning mulk sotish xizmatimiz mulkingiz qiymatini maksimal darajada oshirish va siz uchun eng yaxshi taklifni olishga yordam beradi. Quyidagi bo‘limlarni ko‘rib chiqing va sotuv jarayonining har bir bosqichida qanday yordam bera olishimizni bilib oling.",
+        "description": "Mulkni sotish foydali va qulay tajriba bo‘lishi kerak, Realestatein esa aynan shuni ta’minlaydi. Bizning mulk sotish xizmatimiz mulkingiz qiymatini maksimal darajada oshirish va siz uchun eng yaxshi taklifni olishga yordam beradi. Quyidagi bo‘limlarni ko‘rib chiqing va sotuv jarayonining har bir bosqichida qanday yordam bera olishimizni bilib oling.",
         "cardTitle": "Bugunoq mulkingiz qiymatini oching",
         "cardDescription": "Mulkingizning haqiqiy qiymatini bilishga tayyormisiz? Mulk sotish xizmatlarimiz bilan tanishing va qimmatli mulkingiz uchun eng yaxshi kelishuvga erishishda bizga ishoning.",
         "button": "Batafsil",
@@ -644,23 +644,23 @@
     },
     "what": {
         "title": "Mijozlarimiz nima deydi",
-        "description": "Qadrli mijozlarimizning muvaffaqiyat hikoyalari va samimiy fikrlarini o‘qing. Nima uchun ular ko‘chmas mulk ehtiyojlari uchun realestatein'ni tanlashganini bilib oling.",
+        "description": "Qadrli mijozlarimizning muvaffaqiyat hikoyalari va samimiy fikrlarini o‘qing. Nima uchun ular ko‘chmas mulk ehtiyojlari uchun Realestatein'ni tanlashganini bilib oling.",
         "cards": [
             {
                 "title": "Ajoyib xizmat!",
-                "description": "realestatein bilan tajribamiz juda zo‘r bo‘ldi. Ularning professional jamoasi orzudagi uyimizni topishni juda osonlashtirdi. Tavsiya qilamiz!",
+                "description": "Realestatein bilan tajribamiz juda zo‘r bo‘ldi. Ularning professional jamoasi orzudagi uyimizni topishni juda osonlashtirdi. Tavsiya qilamiz!",
                 "name": "Wade Warren",
                 "state": "AQSH, Kaliforniya"
             },
             {
                 "title": "Tez va ishonchli",
-                "description": "realestatein bizga yuqori darajadagi xizmat ko‘rsatdi. Ular mulkimizni tez va yaxshi narxda sotishga yordam berdi.",
+                "description": "Realestatein bizga yuqori darajadagi xizmat ko‘rsatdi. Ular mulkimizni tez va yaxshi narxda sotishga yordam berdi.",
                 "name": "Emelie Thomson",
                 "state": "AQSH, Florida"
             },
             {
                 "title": "Ishonchli maslahatchilar",
-                "description": "realestatein jamoasi xarid jarayonining har bir bosqichida bizga yordam berdi. Ularning tajribasi va e'tibori juda taassurot qoldirdi.",
+                "description": "Realestatein jamoasi xarid jarayonining har bir bosqichida bizga yordam berdi. Ularning tajribasi va e'tibori juda taassurot qoldirdi.",
                 "name": "John Mans",
                 "state": "AQSH, Nevada"
             },
@@ -672,7 +672,7 @@
             },
             {
                 "title": "Yoqimli tajriba",
-                "description": "realestatein tezkor aloqa va professional xizmat bilan kutganimizdan ham yaxshiroq natija ko‘rsatdi.",
+                "description": "Realestatein tezkor aloqa va professional xizmat bilan kutganimizdan ham yaxshiroq natija ko‘rsatdi.",
                 "name": "Daniel Carter",
                 "state": "AQSH, Chikago"
             },
@@ -684,21 +684,21 @@
             },
             {
                 "title": "Mukammal yo‘l-yo‘riq",
-                "description": "Jarayon davomida doimo qo‘llab-quvvatlashni his qildik. realestatein jamoasi barcha savollarimizga tez va aniq javob berdi.",
+                "description": "Jarayon davomida doimo qo‘llab-quvvatlashni his qildik. Realestatein jamoasi barcha savollarimizga tez va aniq javob berdi.",
                 "name": "Michael Scott",
                 "state": "AQSH, Sietl"
             },
             {
                 "title": "Orzudagi uy topildi",
-                "description": "realestatein tufayli aynan izlagan uyimizni topdik. Jarayon ochiq, oson va juda qulay bo‘ldi.",
+                "description": "Realestatein tufayli aynan izlagan uyimizni topdik. Jarayon ochiq, oson va juda qulay bo‘ldi.",
                 "name": "Emma Wilson",
                 "state": "AQSH, Nyu-York"
             }
         ]
     },
     "world": {
-        "title": "realestatein olamini kashf eting",
-        "description": "Professionalizm va samimiyat uyg‘unlashgan realestatein olamiga qadam qo‘ying. Bizning galereyamiz jamoamiz va ish muhitimiz bilan yaqindan tanishish imkonini beradi."
+        "title": "Realestatein olamini kashf eting",
+        "description": "Professionalizm va samimiyat uyg‘unlashgan Realestatein olamiga qadam qo‘ying. Bizning galereyamiz jamoamiz va ish muhitimiz bilan yaqindan tanishish imkonini beradi."
     },
     "registerTitle": "Hisob yaratish",
     "registerName": "Ism",

@@ -46,6 +46,9 @@ footer {
     .logo {
 
         img {
+            width: 170px;
+            height: auto;
+
             transition: 0.4s ease;
 
             &:hover {

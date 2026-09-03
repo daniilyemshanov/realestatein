@@ -132,8 +132,8 @@ Email: ${data.email}
                 >
 
                     <motion.img
-                        src="/Logo (1).svg"
-                        alt=""
+                        src="/logo-full.png"
+                        alt="Realestatein logo"
 
                         whileHover={{
                             scale: 1.05,

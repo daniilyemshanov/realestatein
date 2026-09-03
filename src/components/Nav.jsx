@@ -49,8 +49,8 @@ const Nav = () => {
 
                 <img
                     className={s.logo}
-                    src="/Symbol.svg"
-                    alt="logo"
+                    src="/logo-icon.png"
+                    alt="Realestatein logo"
                 />
 
                 <div className={s.links}>
