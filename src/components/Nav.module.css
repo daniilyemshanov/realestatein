@@ -15,7 +15,7 @@ body {
 
 .nav {
     background: var(--dark-gray);
-    border-top: 1px solid #703bf7;
+    border-top: 1px solid #4F46E5;
 
     padding: 18px 16px 13px;
 
@@ -107,25 +107,25 @@ body {
 .link:hover {
     background: var(--black);
 
-    border: 1px solid rgba(112, 59, 247, 0.18);
+    border: 1px solid rgba(79, 70, 229, 0.18);
 
     color: var(--violet);
 
     transform: translateY(-2px);
 
     box-shadow:
-        0 8px 20px rgba(112, 59, 247, 0.08);
+        0 8px 20px rgba(79, 70, 229, 0.08);
 }
 
 .active {
-    background: rgba(112, 59, 247, 0.08);
+    background: rgba(79, 70, 229, 0.08);
 
-    border: 1px solid rgba(112, 59, 247, 0.35);
+    border: 1px solid rgba(79, 70, 229, 0.35);
 
     color: var(--white);
 
     box-shadow:
-        0 0 12px rgba(112, 59, 247, .18);
+        0 0 12px rgba(79, 70, 229, .18);
 }
 
 .right {
@@ -174,23 +174,23 @@ body {
 .linkk:hover {
     transform: translateY(-3px);
 
-    border-color: rgba(112, 59, 247, 0.35);
+    border-color: rgba(79, 70, 229, 0.35);
 
     color: var(--violet);
 
     box-shadow:
-        0 10px 25px rgba(112, 59, 247, 0.12);
+        0 10px 25px rgba(79, 70, 229, 0.12);
 }
 
 .activeBtn {
-    background: rgba(112, 59, 247, 0.1);
+    background: rgba(79, 70, 229, 0.1);
 
-    border: 1px solid rgba(112, 59, 247, 0.4);
+    border: 1px solid rgba(79, 70, 229, 0.4);
 
     color: var(--violet);
 
     box-shadow:
-        0 0 18px rgba(112, 59, 247, 0.15);
+        0 0 18px rgba(79, 70, 229, 0.15);
 }
 
 .menu {
@@ -201,7 +201,7 @@ body {
 
     cursor: pointer;
 
-    color: #703bf7;
+    color: #4F46E5;
 }
 
 .btn {
@@ -238,7 +238,7 @@ body {
     transform: translateY(-3px);
 
     box-shadow:
-        0 10px 25px rgba(112, 59, 247, 0.3);
+        0 10px 25px rgba(79, 70, 229, 0.3);
 }
 
 .languageWrapper {
@@ -251,7 +251,7 @@ body {
 
     border-radius: 12px;
 
-    border: 1px solid rgba(112, 59, 247, 0.2);
+    border: 1px solid rgba(79, 70, 229, 0.2);
 
     background: var(--black);
 
@@ -271,10 +271,10 @@ body {
 .languageBtn:hover {
     transform: translateY(-3px);
 
-    border-color: rgba(112, 59, 247, 0.45);
+    border-color: rgba(79, 70, 229, 0.45);
 
     box-shadow:
-        0 10px 25px rgba(112, 59, 247, 0.18);
+        0 10px 25px rgba(79, 70, 229, 0.18);
 }
 
 .languageMenu {
@@ -287,7 +287,7 @@ body {
 
     background: var(--black);
 
-    border: 1px solid rgba(112, 59, 247, 0.2);
+    border: 1px solid rgba(79, 70, 229, 0.2);
 
     border-radius: 18px;
 

@@ -76,7 +76,7 @@
                 transform: translateY(-50%) scale(1.08);
 
                 box-shadow:
-                    0 10px 25px rgba(112, 59, 247, 0.28);
+                    0 10px 25px rgba(79, 70, 229, 0.28);
 
                 &::after {
                     color: white;
@@ -152,7 +152,7 @@
             border-color: var(--violet);
 
             box-shadow:
-                0 14px 40px rgba(112, 59, 247, 0.18);
+                0 14px 40px rgba(79, 70, 229, 0.18);
 
             .image {
                 transform: rotate(5deg) scale(1.05);

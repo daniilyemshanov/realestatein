@@ -1,4 +1,5 @@
 import { supabase } from "./supabase";
+import { supabaseProperties, PROPERTIES_TABLE } from "./supabaseProperties";
 import { createContext, useEffect, useState } from "react";
 import { toast } from "react-toastify";
 
@@ -66,9 +67,10 @@ export const MyProvider = ({ children }) => {
 
         try {
 
-            const { data, error } = await supabase
-                .from("cardss")
-                .select("*");
+            const { data, error } = await supabaseProperties
+                .from(PROPERTIES_TABLE)
+                .select("*")
+                .order("id", { ascending: true });
 
             if (error) throw error;
 
@@ -129,8 +131,8 @@ export const MyProvider = ({ children }) => {
 
         try {
 
-            const { data, error } = await supabase
-                .from("cardss")
+            const { data, error } = await supabaseProperties
+                .from(PROPERTIES_TABLE)
                 .select("*")
                 .eq("id", id)
                 .single();
@@ -191,8 +193,8 @@ export const MyProvider = ({ children }) => {
 
         try {
 
-            const { error } = await supabase
-                .from("cardss")
+            const { error } = await supabaseProperties
+                .from(PROPERTIES_TABLE)
                 .delete()
                 .eq("id", id);
 
@@ -214,8 +216,8 @@ export const MyProvider = ({ children }) => {
 
         try {
 
-            const { error } = await supabase
-                .from("cardss")
+            const { error } = await supabaseProperties
+                .from(PROPERTIES_TABLE)
 
                 .insert([
                     {
@@ -268,8 +270,8 @@ export const MyProvider = ({ children }) => {
 
         try {
 
-            const { error } = await supabase
-                .from("cardss")
+            const { error } = await supabaseProperties
+                .from(PROPERTIES_TABLE)
                 .update({
 
                     title_ru: data.title.ru,

@@ -48,7 +48,7 @@
 
     background:
         linear-gradient(135deg,
-            rgba(112, 59, 247, 0.12),
+            rgba(79, 70, 229, 0.12),
             transparent 40%);
 
     opacity: 0;
@@ -62,7 +62,7 @@
     border-color: var(--violet);
 
     box-shadow:
-        0 0 30px rgba(112, 59, 247, 0.18);
+        0 0 30px rgba(79, 70, 229, 0.18);
 }
 
 .amenities .features .feature:hover::before {
@@ -78,7 +78,7 @@
     background: var(--violet);
 
     box-shadow:
-        0 0 15px rgba(112, 59, 247, 0.8);
+        0 0 15px rgba(79, 70, 229, 0.8);
 
     position: relative;
     z-index: 2;

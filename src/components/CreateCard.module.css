@@ -65,8 +65,8 @@
 
 .inp:focus,
 .textarea:focus {
-  border-color: #703bf7;
-  box-shadow: 0 0 15px rgba(112, 59, 247, 0.25);
+  border-color: #4F46E5;
+  box-shadow: 0 0 15px rgba(79, 70, 229, 0.25);
   transform: translateY(-1px);
 }
 
@@ -79,7 +79,7 @@
   width: 100%;
   padding: 20px;
   border-radius: 14px;
-  background: #703bf7;
+  background: #4F46E5;
   color: white;
   font-size: 18px;
   font-weight: 600;
@@ -91,8 +91,8 @@
 
 .btn:hover {
   transform: translateY(-4px);
-  background: #8254ff;
-  box-shadow: 0 10px 30px rgba(112, 59, 247, 0.4);
+  background: #6D5BF6;
+  box-shadow: 0 10px 30px rgba(79, 70, 229, 0.4);
 }
 
 .btn:active {

@@ -48,7 +48,7 @@
 
                     box-shadow:
                         0 20px 40px rgba(0, 0, 0, .18),
-                        0 0 35px rgba(112, 59, 247, .22);
+                        0 0 35px rgba(79, 70, 229, .22);
 
                     &::before {
                         opacity: 1;
@@ -104,7 +104,7 @@
 
                 background:
                     radial-gradient(circle at top left,
-                        rgba(112, 59, 247, .12),
+                        rgba(79, 70, 229, .12),
                         transparent 45%),
                     var(--black);
 
@@ -117,7 +117,7 @@
 
                     background:
                         radial-gradient(circle,
-                            rgba(112, 59, 247, .22),
+                            rgba(79, 70, 229, .22),
                             transparent 55%);
 
                     opacity: .7;

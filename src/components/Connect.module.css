@@ -42,7 +42,7 @@
 }
 
 .connect .requestForm:hover {
-    box-shadow: 0 0 40px rgba(112, 59, 247, 0.08);
+    box-shadow: 0 0 40px rgba(79, 70, 229, 0.08);
 }
 
 .connect .requestForm .block {
@@ -81,7 +81,7 @@
 
 .connect .requestForm .select:focus {
     border: 1px solid var(--violet);
-    box-shadow: 0 0 15px rgba(112, 59, 247, 0.3);
+    box-shadow: 0 0 15px rgba(79, 70, 229, 0.3);
     transform: translateY(-2px) scale(1.01);
 }
 
@@ -112,7 +112,7 @@
 
 .connect .requestForm .inp:focus {
     border: 1px solid var(--violet);
-    box-shadow: 0 0 15px rgba(112, 59, 247, 0.3);
+    box-shadow: 0 0 15px rgba(79, 70, 229, 0.3);
     transform: translateY(-2px) scale(1.01);
 }
 
@@ -137,7 +137,7 @@
 
 .connect .requestForm .btn:hover {
     transform: translateY(-4px) scale(1.03);
-    box-shadow: 0 10px 25px rgba(112, 59, 247, 0.4);
+    box-shadow: 0 10px 25px rgba(79, 70, 229, 0.4);
 }
 
 .connect .requestForm .btn:active {

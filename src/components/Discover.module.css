@@ -83,25 +83,26 @@
 
     .card {
         border: 1px solid var(--border);
-        border-radius: 12px;
-        padding: 30px;
+        border-radius: 20px;
+        padding: 28px;
         width: 100%;
         min-height: 549px;
-        background: var(--black);
+        background: var(--card);
 
-        transition: 0.5s;
+        transition: 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 
         &:hover {
             transform: translateY(-10px);
-            border-color: var(--violet);
+            border-color: var(--violet-light);
 
-            box-shadow:
-                0 0 30px rgba(112, 59, 247, 0.2);
+            box-shadow: var(--shadow-card);
         }
 
         .image {
             width: 100%;
-            border-radius: 10px;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            border-radius: 14px;
             display: block;
         }
 
@@ -139,10 +140,16 @@
                 color: var(--white);
 
                 border: 1px solid var(--border);
-                border-radius: 28px;
+                border-radius: 999px;
                 padding: 8px 14px;
 
                 background: var(--dark-gray);
+
+                transition: 0.3s;
+
+                &:hover {
+                    border-color: var(--violet-light);
+                }
             }
         }
 
@@ -167,12 +174,12 @@
             }
 
             .linkk {
-                border-radius: 8px;
+                border-radius: 12px;
                 padding: 14px 20px;
                 width: 227px;
                 height: 49px;
 
-                background-color: var(--violet);
+                background: var(--brand-gradient);
 
                 color: white;
                 text-align: center;
@@ -209,10 +216,7 @@
                 &:hover {
                     transform: translateY(-4px) scale(1.03);
 
-                    box-shadow:
-                        0 10px 25px rgba(112, 59, 247, 0.45);
-
-                    background-color: #8254ff;
+                    box-shadow: var(--shadow-btn);
                 }
 
                 &:hover::before {

@@ -1,24 +1,38 @@
 :root {
-  --dark-gray: rgb(26, 26, 26);
-  --black: rgb(20, 20, 20);
+  --dark-gray: rgb(24, 25, 32);
+  --black: rgb(13, 14, 20);
   --white: #fff;
-  --gray: gray;
-  --violet: #703bf7;
+  --gray: #9a9aa5;
+  --violet: #4F46E5;
+  --violet-light: #6D5BF6;
+  --accent: #7C3AED;
+  --brand-gradient: linear-gradient(135deg, #4F46E5 0%, #7C3AED 100%);
 
-  --border: #2a2a2a;
-  --card: #202020;
+  --border: #2a2b36;
+  --card: #191a23;
+
+  --font-family: "Plus Jakarta Sans", sans-serif;
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  --shadow-card: 0 24px 48px -20px rgba(79, 70, 229, 0.35);
+  --shadow-btn: 0 12px 28px rgba(79, 70, 229, 0.35);
 }
 
 
 .whiteMode {
-  --dark-gray: #f5f5f5;
+  --dark-gray: #f5f5f7;
   --black: #ffffff;
-  --white: #111111;
-  --gray: #666666;
-  --violet: #703bf7;
+  --white: #12121a;
+  --gray: #6b6b76;
+  --violet: #4F46E5;
+  --violet-light: #6D5BF6;
+  --accent: #7C3AED;
 
-  --border: #e5e7eb;
-  --card: #fcfcfc;
+  --border: #e6e6ee;
+  --card: #fbfbfd;
 }
 
 
@@ -29,7 +43,7 @@
   border: 0;
   outline: 0;
   text-decoration: none;
-  font-family: sans-serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   scroll-behavior: smooth;
   overflow-wrap: break-word;
 }

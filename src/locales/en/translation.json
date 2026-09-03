@@ -87,7 +87,7 @@
     "amenityEighth7": "Floor-to-Ceiling Windows",
     "amenityEighth8": "Premium Appliances",
     "clientsTitle": "Our Valued Clients",
-    "clientsDescription": "At Estatein, we have had the privilege of working with a diverse range of clients across various industries.",
+    "clientsDescription": "At realestatein, we have had the privilege of working with a diverse range of clients across various industries.",
     "visitWebsite": "Visit Website",
     "domain": "Domain",
     "category": "Category",
@@ -107,11 +107,11 @@
     "clientCategory3": "Business Centers",
     "clientCategory4": "Urban Development",
     "clientCategory5": "Premium Office Spaces",
-    "clientReview1": "Estatein’s expertise in finding the perfect office space for our expanding operations was invaluable.",
-    "clientReview2": "Estatein’s ability to identify prime retail locations helped us expand our brand presence.",
-    "clientReview3": "Estatein’s market expertise made expanding our workspace fast, easy, and stress-free.",
-    "clientReview4": "Estatein connected us with high-value opportunities and delivered exceptional service from start to finish.",
-    "clientReview5": "Estatein helped us secure premium office locations with a smooth and professional process.",
+    "clientReview1": "realestatein’s expertise in finding the perfect office space for our expanding operations was invaluable.",
+    "clientReview2": "realestatein’s ability to identify prime retail locations helped us expand our brand presence.",
+    "clientReview3": "realestatein’s market expertise made expanding our workspace fast, easy, and stress-free.",
+    "clientReview4": "realestatein connected us with high-value opportunities and delivered exceptional service from start to finish.",
+    "clientReview5": "realestatein helped us secure premium office locations with a smooth and professional process.",
     "connectTitle": "Let’s Find Your Perfect Property",
     "connectDescription": "Whether you're looking to buy your dream home, sell your property, invest in real estate, or explore new opportunities — our team is here to guide you through every step of the journey.",
     "firstName": "First Name",
@@ -188,7 +188,7 @@
     "experienceText": "Ready to experience hassle-free property management? Let us handle the complexities while you enjoy the benefits of property ownership.",
     "learnMore": "Learn More",
     "elevateTitle": "Elevate Your Real Estate Experience",
-    "elevateText": "Welcome to Estatein, where your real estate aspirations meet expert guidance. Explore our comprehensive range of services, each designed to cater to your unique needs and dreams.",
+    "elevateText": "Welcome to realestatein, where your real estate aspirations meet expert guidance. Explore our comprehensive range of services, each designed to cater to your unique needs and dreams.",
     "featuredTitle": "Similar Properties",
     "featuredText": "Explore other properties that might interest you in similar locations and price ranges.",
     "viewAll": "View All Properties",
@@ -201,7 +201,7 @@
     "featured7": "A sophisticated penthouse with panoramic city views and luxury modern architecture...",
     "featured8": "A stylish family estate located in a peaceful premium neighborhood with spacious living areas...",
     "featured2Title": "Featured Properties",
-    "featuredDescription": "Explore our handpicked selection of featured properties. Each listing offers a glimpse into exceptional homes and investments available through Estatein.",
+    "featuredDescription": "Explore our handpicked selection of featured properties. Each listing offers a glimpse into exceptional homes and investments available through realestatein.",
     "viewAllProperties": "View All Properties",
     "viewProperty": "View Property Details",
     "property1Description": "A stunning 4-bedroom, 3-bathroom villa in a peaceful suburban neighborhood...",
@@ -237,7 +237,7 @@
     "property8Bathrooms": "3-Bathroom",
     "property8Type": "House",
     "findTitle": "Find Your Dream Property",
-    "findDescription": "Welcome to Estatein, where your dream property awaits in every corner of our beautiful world. Explore our curated selection of properties, each offering a unique story and a chance to redefine your life.",
+    "findDescription": "Welcome to realestatein, where your dream property awaits in every corner of our beautiful world. Explore our curated selection of properties, each offering a unique story and a chance to redefine your life.",
     "enterEmail": "Enter Your Email",
     "send": "Send",
     "success": "Success!",
@@ -260,9 +260,9 @@
     "closing": "Closing Success",
     "contactForm": "Contact Form",
     "ourOffices": "Our Offices",
-    "getTitle": "Get in Touch with Estatein",
-    "getDescription": "Welcome to Estatein's Contact Us page. We're here to assist you with any inquiries, requests, or feedback you may have. Whether you're looking to buy or sell a property, explore investment opportunities, or simply want to connect, we're just a message away.",
-    "rights": "@2023 Estatein. All Rights Reserved.",
+    "getTitle": "Get in Touch with realestatein",
+    "getDescription": "Welcome to realestatein's Contact Us page. We're here to assist you with any inquiries, requests, or feedback you may have. Whether you're looking to buy or sell a property, explore investment opportunities, or simply want to connect, we're just a message away.",
+    "rights": "@2026 realestatein. All Rights Reserved.",
     "terms": "Terms & Conditions",
     "happenTitle": "Let's Make it Happen",
     "happenDescription": "Ready to take the first step toward your dream property? Fill out the form below, and our real estate experts will help you find the perfect property.",
@@ -273,7 +273,7 @@
     "checkboxRequired": "The checkbox is required",
     "agreePolicy": "I agree with Terms of Use and Privacy Policy",
     "heroTitle1": "Discover Your Dream",
-    "heroTitle2": "Property with Estatein",
+    "heroTitle2": "Property with realestatein",
     "heroSubtitle": "Your journey to finding the perfect property begins here. Explore our listings to find the home that matches your dreams.",
     "browseProperties": "Browse Properties",
     "happyCustomers": "Happy Customers",
@@ -287,8 +287,8 @@
     "regionalOffices": "Regional Offices",
     "mainHeadquarters": "Main Headquarters",
     "getDirection": "Get Direction",
-    "navigatingTitle": "Navigating the Estatein Experience",
-    "navigatingDescription": "At Estatein, we've designed a straightforward process to help you find and purchase your dream property with ease. Here's a step-by-step guide to how it all works.",
+    "navigatingTitle": "Navigating the realestatein Experience",
+    "navigatingDescription": "At realestatein, we've designed a straightforward process to help you find and purchase your dream property with ease. Here's a step-by-step guide to how it all works.",
     "step01": "Step 01",
     "step02": "Step 02",
     "step03": "Step 03",
@@ -429,26 +429,26 @@
     },
     "f": {
         "title": "Frequently Asked Questions",
-        "subtitle": "Find answers to common questions about Estatein's services, property listings, and the real estate process.",
+        "subtitle": "Find answers to common questions about realestatein's services, property listings, and the real estate process.",
         "items": {
             "q1": {
-                "title": "How do I search for properties on Estatein?",
+                "title": "How do I search for properties on realestatein?",
                 "desc": "Learn how to use our user-friendly search tools to find properties that perfectly match your budget, location, and lifestyle preferences."
             },
             "q2": {
-                "title": "What documents do I need to sell my property through Estatein?",
-                "desc": "Find out which documents and legal paperwork you need to successfully sell your property through Estatein with a smooth process."
+                "title": "What documents do I need to sell my property through realestatein?",
+                "desc": "Find out which documents and legal paperwork you need to successfully sell your property through realestatein with a smooth process."
             },
             "q3": {
-                "title": "How can I contact an Estatein agent?",
+                "title": "How can I contact an realestatein agent?",
                 "desc": "Discover the different ways you can get in touch with our experienced agents for personalized assistance and support."
             },
             "q4": {
                 "title": "Can I schedule a property viewing online?",
-                "desc": "Yes, Estatein allows you to easily book property viewings online at a time that works best for you."
+                "desc": "Yes, realestatein allows you to easily book property viewings online at a time that works best for you."
             },
             "q5": {
-                "title": "Does Estatein offer mortgage assistance?",
+                "title": "Does realestatein offer mortgage assistance?",
                 "desc": "Explore our mortgage assistance services and get connected with trusted financial partners for better loan options."
             },
             "q6": {
@@ -456,18 +456,18 @@
                 "desc": "Our listings are updated frequently to ensure you always have access to the latest available properties and accurate information."
             },
             "q7": {
-                "title": "Can I list my property for rent on Estatein?",
-                "desc": "Yes, homeowners can easily list rental properties on Estatein and connect with potential tenants quickly."
+                "title": "Can I list my property for rent on realestatein?",
+                "desc": "Yes, homeowners can easily list rental properties on realestatein and connect with potential tenants quickly."
             },
             "q8": {
-                "title": "Is Estatein available in multiple locations?",
-                "desc": "Estatein offers services across multiple cities and regions, helping clients find properties in their preferred locations."
+                "title": "Is realestatein available in multiple locations?",
+                "desc": "realestatein offers services across multiple cities and regions, helping clients find properties in their preferred locations."
             }
         }
     },
     "smart": {
         "title": "Smart Investments, Informed Decisions",
-        "subtitle": "Building a real estate portfolio requires a strategic approach. Estatein's Investment Advisory Service empowers you to make smart investments and informed decisions.",
+        "subtitle": "Building a real estate portfolio requires a strategic approach. realestatein's Investment Advisory Service empowers you to make smart investments and informed decisions.",
         "cta": {
             "title": "Unlock Your Investment Potential",
             "desc": "Explore our Property Management Service categories and let us handle the complexities while you enjoy the benefits of property ownership.",
@@ -493,8 +493,8 @@
         ]
     },
     "team": {
-        "title": "Meet the Estatein Team",
-        "subtitle": "At Estatein, our success is driven by the dedication and expertise of our team. Get to know the people behind our mission to make your real estate dreams a reality.",
+        "title": "Meet the realestatein Team",
+        "subtitle": "At realestatein, our success is driven by the dedication and expertise of our team. Get to know the people behind our mission to make your real estate dreams a reality.",
         "items": [
             {
                 "name": "Max Mitchell",
@@ -520,7 +520,7 @@
     },
     "unlock": {
         "title": "Unlock Property Value",
-        "description": "Selling your property should be a rewarding experience, and at Estatein, we make sure it is. Our Property Selling Service is designed to maximize the value of your property, ensuring you get the best deal possible. Explore the categories below to see how we can help you at every step of your selling journey.",
+        "description": "Selling your property should be a rewarding experience, and at realestatein, we make sure it is. Our Property Selling Service is designed to maximize the value of your property, ensuring you get the best deal possible. Explore the categories below to see how we can help you at every step of your selling journey.",
         "cardTitle": "Unlock the Value of Your Property Today",
         "cardDescription": "Ready to unlock the true value of your property? Explore our Property Selling Service categories and let us help you achieve the best deal possible for your valuable asset.",
         "button": "Learn More",
@@ -639,23 +639,23 @@
     },
     "what": {
         "title": "What Our Clients Say",
-        "description": "Read the success stories and heartfelt testimonials from our valued clients. Discover why they chose Estatein for their real estate needs.",
+        "description": "Read the success stories and heartfelt testimonials from our valued clients. Discover why they chose realestatein for their real estate needs.",
         "cards": [
             {
                 "title": "Exceptional Service!",
-                "description": "Our experience with Estatein was outstanding. Their team's dedication and professionalism made finding our dream home a breeze. Highly recommended!",
+                "description": "Our experience with realestatein was outstanding. Their team's dedication and professionalism made finding our dream home a breeze. Highly recommended!",
                 "name": "Wade Warren",
                 "state": "USA, California"
             },
             {
                 "title": "Efficient and Reliable",
-                "description": "Estatein provided us with top-notch service. They helped us sell our property quickly and at a great price. We couldn't be happier with the results.",
+                "description": "realestatein provided us with top-notch service. They helped us sell our property quickly and at a great price. We couldn't be happier with the results.",
                 "name": "Emelie Thomson",
                 "state": "USA, Florida"
             },
             {
                 "title": "Trusted Advisors",
-                "description": "The Estatein team guided us through the entire buying process. Their knowledge and commitment to our needs were impressive. Thank you for your support!",
+                "description": "The realestatein team guided us through the entire buying process. Their knowledge and commitment to our needs were impressive. Thank you for your support!",
                 "name": "John Mans",
                 "state": "USA, Nevada"
             },
@@ -667,7 +667,7 @@
             },
             {
                 "title": "Smooth Experience",
-                "description": "Estatein exceeded our expectations with their fast communication and professional service. Highly satisfied with the results.",
+                "description": "realestatein exceeded our expectations with their fast communication and professional service. Highly satisfied with the results.",
                 "name": "Daniel Carter",
                 "state": "USA, Chicago"
             },
@@ -679,21 +679,21 @@
             },
             {
                 "title": "Perfect Guidance",
-                "description": "We always felt supported during the entire process. The Estatein team answered every question quickly and clearly.",
+                "description": "We always felt supported during the entire process. The realestatein team answered every question quickly and clearly.",
                 "name": "Michael Scott",
                 "state": "USA, Seattle"
             },
             {
                 "title": "Dream Home Achieved",
-                "description": "Thanks to Estatein, we found exactly what we were looking for. The process was transparent, easy, and enjoyable.",
+                "description": "Thanks to realestatein, we found exactly what we were looking for. The process was transparent, easy, and enjoyable.",
                 "name": "Emma Wilson",
                 "state": "USA, New York"
             }
         ]
     },
     "world": {
-        "title": "Explore Estatein's World",
-        "description": "Step inside the world of Estatein, where professionalism meets warmth, and expertise meets passion. Our gallery offers a glimpse into our team and workspaces, inviting you to get to know us better."
+        "title": "Explore realestatein's World",
+        "description": "Step inside the world of realestatein, where professionalism meets warmth, and expertise meets passion. Our gallery offers a glimpse into our team and workspaces, inviting you to get to know us better."
     },
     "registerTitle": "Create Account",
     "registerName": "Name",

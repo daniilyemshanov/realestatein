@@ -19,7 +19,7 @@ footer {
         width: 500px;
         height: 220px;
 
-        background: rgba(112, 59, 247, 0.1);
+        background: rgba(79, 70, 229, 0.1);
 
         filter: blur(120px);
 
@@ -50,7 +50,7 @@ footer {
 
             &:hover {
                 transform: scale(1.05) rotate(-2deg);
-                filter: drop-shadow(0 0 10px rgba(112, 59, 247, 0.5));
+                filter: drop-shadow(0 0 10px rgba(79, 70, 229, 0.5));
             }
         }
 
@@ -83,11 +83,11 @@ footer {
             &:hover {
                 transform: translateY(-3px);
 
-                border-color: rgba(112, 59, 247, 0.5);
+                border-color: rgba(79, 70, 229, 0.5);
 
                 box-shadow:
-                    0 0 20px rgba(112, 59, 247, 0.15),
-                    0 0 40px rgba(112, 59, 247, 0.08);
+                    0 0 20px rgba(79, 70, 229, 0.15),
+                    0 0 40px rgba(79, 70, 229, 0.08);
             }
 
             input {
@@ -129,7 +129,7 @@ footer {
                 &:hover {
                     transform: scale(1.08);
 
-                    box-shadow: 0 0 16px rgba(112, 59, 247, 0.55);
+                    box-shadow: 0 0 16px rgba(79, 70, 229, 0.55);
                 }
 
                 &:active {
@@ -181,7 +181,7 @@ footer {
 
             background: linear-gradient(to bottom,
                     transparent,
-                    rgba(112, 59, 247, 0.45),
+                    rgba(79, 70, 229, 0.45),
                     transparent);
 
             transition: 0.4s;
@@ -254,7 +254,7 @@ footer {
 
                 transform: translateX(5px);
 
-                text-shadow: 0 0 10px rgba(112, 59, 247, 0.7);
+                text-shadow: 0 0 10px rgba(79, 70, 229, 0.7);
             }
 
             &:hover::after {
