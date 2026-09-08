@@ -17,7 +17,7 @@ const Property = () => {
     const [index, setIndex] = useState(0);
 
     const images = [
-        "/495c8c25-fc6c-43c7-9096-aa7ff174a0b7.png",
+        "/495c8c25-fc6c-43c7-9096-aa7ff174a0b7.webp",
         "/YPohWtlamxLknR_UYB6juVVhT6XRWvKwKSC5nzEnL-rHeqJGD175Fp9ujPlkkVnpWySf6kdJEUI2anHWpB_ei0LFh6vk710Av2ndpmtamQyGys2mtyBZppNYtmnDwNWQFEfSh0RjKlBlV3RjS-thRcEx8zNQ5iIobsb1E6QyYRHvLJFKrL-pXO3vCLYp0Xgm.jpg",
         "/4UV44NVzBwvNCTFIOjCVPMsB8WgbgXEHstNlGspPIxycBKSrTQLiftc14qIjSagOKATCuQvcdFA1khvn9OifTvQI_MMAgEvPSo8uaQIo9SGtbH2GyHQlJp8J8VKYs77Cym3B6__bvlS7ehqOGP_fk3uHtN6H6_3BMmcsLssrkyT3qhVDyMSmq7xJruul3HbJ.jpg",
         "/efoQHcM27OvNX0NQWPWGq2i3BxVpoE2hn47eD6JHXi9Ag0PywSTPtvzrDbSOlgbqhhB6d9UdJNbdnaqzeBFIWi964bkUoEa3XeW_H3CCxI6hY12cei_Ur6YYPkmEK1uF3fsePWl-zc5w-1pzP983dQdaHq8XcDMgGTgEUwuU7MPwXer9V2wVoXwDf_sytvEL.jpg",

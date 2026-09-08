@@ -12,7 +12,7 @@ const World = () => {
             <div className={s.images}>
 
                 <motion.img
-                    src="/Image (7).png"
+                    src="/Image (7).webp"
                     alt=""
                     className={s.img}
 
@@ -37,7 +37,7 @@ const World = () => {
                 />
 
                 <motion.img
-                    src="/Image (8).png"
+                    src="/Image (8).webp"
                     alt=""
                     className={s.img}
 
@@ -63,7 +63,7 @@ const World = () => {
                 />
 
                 <motion.img
-                    src="/Image (9).png"
+                    src="/Image (9).webp"
                     alt=""
                     className={s.img}
 
@@ -89,7 +89,7 @@ const World = () => {
                 />
 
                 <motion.img
-                    src="/Image (10).png"
+                    src="/Image (10).webp"
                     alt=""
                     className={s.imgg}
 
@@ -115,7 +115,7 @@ const World = () => {
                 />
 
                 <motion.img
-                    src="/Image (11).png"
+                    src="/Image (11).webp"
                     alt=""
                     className={s.imgg}
 
@@ -182,7 +182,7 @@ const World = () => {
                 </motion.div>
 
                 <motion.img
-                    src="/Image (12).png"
+                    src="/Image (12).webp"
                     alt=""
                     className={s.img}
 

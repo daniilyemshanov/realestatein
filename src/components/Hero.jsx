@@ -128,7 +128,7 @@ const Hero = () => {
 
             </motion.div>
             <motion.img
-                src="/Container (1).png"
+                src="/Container (1).webp"
                 alt=""
                 className={s.imgg}
 

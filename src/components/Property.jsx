@@ -17,7 +17,7 @@ const Property = () => {
     const [index, setIndex] = useState(0);
 
     const images = [
-        "/aaab60f0-97d6-46aa-97fa-807504b62433.png",
+        "/aaab60f0-97d6-46aa-97fa-807504b62433.webp",
         "/wAIKhOn7sDTvhTxIDI98tF8DPl6nT28qQDi_9uzaz79Sz7F88C9hRM6hfkOnSMKY7OgR8p3mx69s0ui_N2HBT0Ftcmcyxiypesf5Qyg-PHYHsS44ffbkC4_XhZBeHO5c0M243rng3267lDB2w3T5d8urWDPnsZqrb90cVCdIsUk7rsZl_lZDt37_izTmfHhi.jpg",
         "/flF0q0kHw9h-exf5dCV57Qud2-CzyDTPoZ9OMOHEwKO_zaVBvhp1meNaq6HCA5sTGjMSXVM4sKLWfhM0e01OnNqRD9uHlwEZmbJwbYfDB2_kltZ9PHwS26Xv_0XEqHEZiAyDyt0ENIRKIjqXbsdyTxRfXRgZSCgu05E6sMl7u9IlVgVkqVQWd-yhWYF4XV1Q.jpg",
         "/V7YOyDn3Vo4JC54oLwNryLlFdZyDbOrCqS7s7sAc3VpfBIwZwTVFtWNZIEWIsorQxB7vX_vK6zycFcBxwe5qbN5Pwkkols82-F54ANlVKZ8IgF_UjcothDCAh5Nd7gc8ztnADy7LDbPfrApm7Pce9XUULe59DuqtKIEaWrdxdU6XyuPLqK-mneus1cjmJRmS.jpg",

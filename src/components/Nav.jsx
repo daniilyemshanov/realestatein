@@ -60,7 +60,7 @@ const Nav = () => {
 
                 <img
                     className={s.logo}
-                    src="/logo-icon.png"
+                    src="/logo-icon.webp"
                     alt="Realestatein logo"
                     onClick={goHome}
                     style={{ cursor: "pointer" }}

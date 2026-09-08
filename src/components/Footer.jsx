@@ -132,7 +132,7 @@ Email: ${data.email}
                 >
 
                     <motion.img
-                        src="/logo-full.png"
+                        src="/logo-full.webp"
                         alt="Realestatein logo"
 
                         whileHover={{

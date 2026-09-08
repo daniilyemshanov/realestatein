@@ -84,7 +84,7 @@ const Journey = () => {
             </motion.div>
 
             <motion.img
-                src="/Sub Container.png"
+                src="/Sub Container.webp"
                 alt=""
 
                 initial={{ opacity: 0, x: 100, scale: 0.9 }}

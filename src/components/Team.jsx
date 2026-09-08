@@ -9,7 +9,7 @@ const Team = () => {
     const team = [
         {
             id: 1,
-            image: "/Image (3).png",
+            image: "/Image (3).webp",
             name: t("team.items.0.name"),
             work: t("team.items.0.work"),
             info: t("team.items.0.info"),
@@ -17,7 +17,7 @@ const Team = () => {
 
         {
             id: 2,
-            image: "/Image (4).png",
+            image: "/Image (4).webp",
             name: t("team.items.1.name"),
             work: t("team.items.1.work"),
             info: t("team.items.1.info"),
@@ -25,7 +25,7 @@ const Team = () => {
 
         {
             id: 3,
-            image: "/Image (5).png",
+            image: "/Image (5).webp",
             name: t("team.items.2.name"),
             work: t("team.items.2.work"),
             info: t("team.items.2.info"),
@@ -33,7 +33,7 @@ const Team = () => {
 
         {
             id: 4,
-            image: "/Image (6).png",
+            image: "/Image (6).webp",
             name: t("team.items.3.name"),
             work: t("team.items.3.work"),
             info: t("team.items.3.info"),

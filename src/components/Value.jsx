@@ -32,7 +32,7 @@ const Value = () => {
             id: 4,
             title: t("value.items.3.title"),
             description: t("value.items.3.description"),
-            image: "/Icon Container (3).svg",
+            image: "/Icon Container.svg",
         },
     ];
 
