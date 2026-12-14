@@ -1,9 +1,9 @@
 import s from './Connect.module.css'
 import { useForm } from "react-hook-form"
-import axios from "axios"
 import { toast } from "react-toastify"
 import { motion } from "framer-motion"
 import { useTranslation } from "react-i18next"
+import { submitTelegramForm } from "../utils/telegramApi"
 
 const Connect = () => {
 
@@ -15,36 +15,23 @@ const Connect = () => {
         formState: { errors },
     } = useForm();
 
-    const token = import.meta.env.VITE_TOKEN;
-    const chatId = import.meta.env.VITE_CHAT_ID;
-
     const sendTelegram = async (data) => {
-
-        const message = `
-FirstName: ${data.firstname}
-LastName: ${data.secondname}
-Email: ${data.email}
-Phone: ${data.phone}
-Inquiry: ${data.inquiry}
-Heard From: ${data.hear}
-Message: ${data.description}
-`;
-
         try {
-
-            await axios.post(
-                `https://api.telegram.org/bot${token}/sendMessage`,
-                {
-                    chat_id: chatId,
-                    text: message,
-                }
-            );
+            await submitTelegramForm({
+                source: "connect",
+                firstname: data.firstname,
+                secondname: data.secondname,
+                email: data.email,
+                phone: data.phone,
+                inquiry: data.inquiry,
+                hear: data.hear,
+                description: data.description,
+                website: data.website,
+            });
 
             toast.success(t("messageSent"));
 
-        } catch (error) {
-
-            console.log(error);
+        } catch {
             toast.error(t("messageError"));
         }
     };
@@ -135,6 +122,15 @@ Message: ${data.description}
                     amount: 0.2
                 }}
             >
+
+                <input
+                    type="text"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    aria-hidden="true"
+                    style={{ display: "none" }}
+                    {...register("website")}
+                />
 
                 <div className={s.block}>
 

@@ -1,9 +1,9 @@
 import s from './Happen.module.css'
 import { motion } from "framer-motion"
 import { useForm } from "react-hook-form"
-import axios from "axios"
 import { toast } from "react-toastify"
 import { useTranslation } from 'react-i18next'
+import { submitTelegramForm } from "../utils/telegramApi"
 
 const Happen = () => {
 
@@ -15,35 +15,21 @@ const Happen = () => {
         formState: { errors },
     } = useForm();
 
-    const token = import.meta.env.VITE_TOKEN;
-    const chatId = import.meta.env.VITE_CHAT_ID;
-
     const sendTelegram = async (data) => {
-
-        const message = `
-FirstName: ${data.firstname}
-LastName: ${data.secondname}
-Email: ${data.email}
-Description: ${data.description}
-`;
-
         try {
-
-            await axios.post(
-                `https://api.telegram.org/bot${token}/sendMessage`,
-                {
-                    chat_id: chatId,
-                    text: message,
-                }
-            );
+            await submitTelegramForm({
+                source: "happen",
+                firstname: data.firstname,
+                secondname: data.secondname,
+                email: data.email,
+                description: data.description,
+                website: data.website,
+            });
 
             toast.success(t("messageSent"));
 
-        } catch (error) {
-
-            console.log(error);
+        } catch {
             toast.error(t("error"));
-
         }
     };
 
@@ -300,6 +286,15 @@ Description: ${data.description}
                 )}
 
                 <div className={s.box}>
+
+                    <input
+                        type="text"
+                        tabIndex={-1}
+                        autoComplete="off"
+                        aria-hidden="true"
+                        style={{ display: "none" }}
+                        {...register("website")}
+                    />
 
                     <input
                         id="check"

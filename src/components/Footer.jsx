@@ -1,4 +1,3 @@
-import axios from 'axios';
 import s from './Footer.module.css';
 import { useForm } from "react-hook-form";
 import { toast } from 'react-toastify';
@@ -6,6 +5,7 @@ import { useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 import Gray from './Gray';
 import { useTranslation } from 'react-i18next';
+import { submitTelegramForm } from '../utils/telegramApi';
 
 const Footer = () => {
 
@@ -48,34 +48,20 @@ const Footer = () => {
         reset
     } = useForm();
 
-    const token = import.meta.env.VITE_TOKEN;
-    const chatId = import.meta.env.VITE_CHAT_ID;
-
-    const urlTelegram = `https://api.telegram.org/bot${token}/sendMessage`;
-
     const sendTelegram = async (data) => {
-
-        const message = `
-Email: ${data.email}
-        `;
-
         try {
-
-            await axios.post(urlTelegram, {
-                chat_id: chatId,
-                text: message,
+            await submitTelegramForm({
+                source: "newsletter",
+                email: data.email,
+                website: data.website,
             });
 
             toast.success(t("success"));
 
             reset();
 
-        } catch (error) {
-
-            console.log(error);
-
+        } catch {
             toast.error(t("error"));
-
         }
     };
 
@@ -149,6 +135,15 @@ Email: ${data.email}
                         className={s.form}
                         onSubmit={handleSubmit(onSubmit)}
                     >
+
+                        <input
+                            type="text"
+                            tabIndex={-1}
+                            autoComplete="off"
+                            aria-hidden="true"
+                            style={{ display: "none" }}
+                            {...register("website")}
+                        />
 
                         <img src="/Vector.svg" alt="" />
 
