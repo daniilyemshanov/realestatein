@@ -68,10 +68,12 @@
     }
 
     .cardd {
-        background-image: url("/Abstract Design (1).webp");
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: cover;
+        background:
+            linear-gradient(var(--card-overlay), var(--card-overlay)),
+            url("/Abstract Design (1).webp") center / cover no-repeat;
+        background-color: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
 
         display: flex;
         flex-direction: column;
@@ -132,7 +134,7 @@
 
             text-align: center;
 
-            background: rgba(255, 255, 255, 0.04);
+            background: var(--card-elevated);
 
             transition: .3s ease;
 

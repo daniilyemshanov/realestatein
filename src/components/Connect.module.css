@@ -33,7 +33,7 @@
     border: 1px solid var(--border);
     border-radius: 14px;
     padding: 50px;
-    background: var(--black);
+    background: var(--card);
     display: flex;
     flex-direction: column;
     gap: 24px;
@@ -61,7 +61,7 @@
 
 .connect .requestForm .select {
     width: 100%;
-    background: var(--dark-gray);
+    background: var(--black);
     border: 1px solid var(--border);
     border-radius: 10px;
     padding: 18px 20px;
@@ -92,7 +92,7 @@
 
 .connect .requestForm .inp {
     width: 100%;
-    background: var(--dark-gray);
+    background: var(--black);
     border: 1px solid var(--border);
     border-radius: 10px;
     padding: 18px 20px;

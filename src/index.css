@@ -4,11 +4,12 @@
   --dark-gray: #14221F;
   --card: #14221F;
   --card-elevated: #1B2D29;
-  --border: rgba(216, 226, 222, 0.12);
+  --border: rgba(216, 226, 222, 0.16);
 
   /* Crisp Mist & Sage Typography */
   --white: #F2F5F4;
-  --gray: #9FB0AA;
+  --gray: #B8C7C1;
+  --card-overlay: rgba(20, 34, 31, 0.88);
 
   /* Architectural Terracotta Accents */
   --violet: #C87855;
@@ -45,6 +46,7 @@
   /* Deep Forest Ink & Sage Slate */
   --white: #16201E;
   --gray: #52635E;
+  --card-overlay: rgba(255, 255, 255, 0.9);
 
   /* Rich Terracotta for High Light-Mode Contrast */
   --violet: #B25E3B;

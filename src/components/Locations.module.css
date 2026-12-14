@@ -248,6 +248,10 @@
                 }
             }
 
+            :global(.whiteMode) & .info .box img {
+                filter: brightness(0) saturate(100%) opacity(0.75);
+            }
+
             .direction {
                 width: 100%;
 

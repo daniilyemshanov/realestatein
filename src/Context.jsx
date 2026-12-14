@@ -1,4 +1,9 @@
-import { supabaseProperties, PROPERTIES_TABLE } from "./supabaseProperties";
+import {
+    supabaseProperties,
+    PROPERTIES_TABLE,
+    isSupabasePropertiesConfigured,
+} from "./supabaseProperties";
+import fallbackDb from "../db.json";
 import { createContext, useCallback, useEffect, useState } from "react";
 import { toast } from "react-toastify";
 import { sanitizeImageUrl, sanitizeInternalLink } from "./utils/urlSafety";
@@ -133,7 +138,26 @@ export const MyProvider = ({ children }) => {
         }
     };
 
+    const getFallbackCards = useCallback(() => {
+        const list = Array.isArray(fallbackDb?.properties)
+            ? fallbackDb.properties
+            : [];
+        return list.map((item) => ({
+            ...item,
+            image: sanitizeImageUrl(item.image),
+            link: sanitizeInternalLink(item.link),
+            bedroomIcon: item.bedroomIcon || "/BACKGROUND_2.svg",
+            bathroomIcon: item.bathroomIcon || "/Icon.svg",
+            typeIcon: item.typeIcon || "/Icon (1).svg",
+        }));
+    }, []);
+
     const getCards = useCallback(async () => {
+        if (!isSupabasePropertiesConfigured) {
+            setCards(getFallbackCards());
+            return;
+        }
+
         try {
             const { data, error } = await supabaseProperties
                 .from(PROPERTIES_TABLE)
@@ -142,7 +166,12 @@ export const MyProvider = ({ children }) => {
 
             if (error) throw error;
 
-            const formattedData = (data || []).map((item) => ({
+            if (!data || data.length === 0) {
+                setCards(getFallbackCards());
+                return;
+            }
+
+            const formattedData = data.map((item) => ({
                 id: item.id,
 
                 title: {
@@ -186,11 +215,29 @@ export const MyProvider = ({ children }) => {
 
             setCards(formattedData);
         } catch {
-            toast.error("Ошибка загрузки");
+            const fallback = getFallbackCards();
+            if (fallback.length > 0) {
+                setCards(fallback);
+            } else {
+                toast.error("Ошибка загрузки");
+            }
         }
-    }, []);
+    }, [getFallbackCards]);
 
     const getCardId = useCallback(async (id) => {
+        const findFallbackCard = () =>
+            getFallbackCards().find((item) => String(item.id) === String(id)) || null;
+
+        if (!isSupabasePropertiesConfigured) {
+            const fallbackCard = findFallbackCard();
+            if (fallbackCard) {
+                setCardId(fallbackCard);
+            } else {
+                toast.error("Карточка не найдена");
+            }
+            return;
+        }
+
         try {
             const { data, error } = await supabaseProperties
                 .from(PROPERTIES_TABLE)
@@ -198,7 +245,7 @@ export const MyProvider = ({ children }) => {
                 .eq("id", id)
                 .single();
 
-            if (error) throw error;
+            if (error || !data) throw error || new Error("Not found");
 
             const formattedCard = {
                 id: data.id,
@@ -241,9 +288,14 @@ export const MyProvider = ({ children }) => {
 
             setCardId(formattedCard);
         } catch {
-            toast.error("Карточка не найдена");
+            const fallbackCard = findFallbackCard();
+            if (fallbackCard) {
+                setCardId(fallbackCard);
+            } else {
+                toast.error("Карточка не найдена");
+            }
         }
-    }, []);
+    }, [getFallbackCards]);
 
     const deleteCard = async (id) => {
         if (!isAdmin) {

@@ -11,9 +11,13 @@ import { createClient } from '@supabase/supabase-js'
 const supabasePropertiesUrl = import.meta.env.VITE_SUPABASE_PROPERTIES_URL
 const supabasePropertiesKey = import.meta.env.VITE_SUPABASE_PROPERTIES_KEY
 
-if (!supabasePropertiesUrl || !supabasePropertiesKey) {
+export const isSupabasePropertiesConfigured = Boolean(
+    supabasePropertiesUrl && supabasePropertiesKey
+)
+
+if (!isSupabasePropertiesConfigured) {
     console.warn(
-        '[realestatein] Не заданы VITE_SUPABASE_PROPERTIES_URL / VITE_SUPABASE_PROPERTIES_KEY в .env — карточки недвижимости не смогут загрузиться из новой таблицы.'
+        '[realestatein] Не заданы VITE_SUPABASE_PROPERTIES_URL / VITE_SUPABASE_PROPERTIES_KEY в .env — используется резервный каталог из db.json.'
     )
 }
 
