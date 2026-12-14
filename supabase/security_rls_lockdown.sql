@@ -69,6 +69,29 @@ BEGIN
     END LOOP;
 END $$;
 
+-- 3b. Ensure public.profiles (if present) allows users to read/update only their own row
+--     and does not block auth.users signup triggers
+DO $$
+DECLARE
+    pol RECORD;
+BEGIN
+    IF to_regclass('public.profiles') IS NOT NULL THEN
+        FOR pol IN
+            SELECT policyname
+            FROM pg_policies
+            WHERE schemaname = 'public' AND tablename = 'profiles'
+        LOOP
+            EXECUTE format('DROP POLICY IF EXISTS %I ON public.profiles;', pol.policyname);
+        END LOOP;
+
+        EXECUTE 'CREATE POLICY "Users can read own profile" ON public.profiles FOR SELECT TO authenticated USING (auth.uid() = id);';
+        EXECUTE 'CREATE POLICY "Users can insert own profile" ON public.profiles FOR INSERT TO authenticated WITH CHECK (auth.uid() = id);';
+        EXECUTE 'CREATE POLICY "Users can update own profile" ON public.profiles FOR UPDATE TO authenticated USING (auth.uid() = id) WITH CHECK (auth.uid() = id);';
+        EXECUTE 'REVOKE ALL ON public.profiles FROM anon;';
+        EXECUTE 'GRANT SELECT, INSERT, UPDATE ON public.profiles TO authenticated;';
+    END IF;
+END $$;
+
 -- 4. Lock down public.realestatein_properties
 --    - Public SELECT allowed (property showcase)
 --    - INSERT / UPDATE / DELETE strictly restricted to verified admins

@@ -6,6 +6,42 @@ import { motion } from "framer-motion"
 import { toast } from "react-toastify"
 import { supabaseProperties } from "../supabaseProperties"
 
+function formatSignUpError(error) {
+    const code = error?.code || ""
+    const msg = (error?.message || "").toLowerCase()
+
+    if (
+        code === "user_already_exists" ||
+        msg.includes("already registered") ||
+        msg.includes("already exists")
+    ) {
+        return "Пользователь с таким email уже зарегистрирован"
+    }
+
+    if (code === "weak_password" || msg.includes("password")) {
+        return "Слишком слабый пароль. Используйте минимум 6 символов (буквы и цифры)"
+    }
+
+    if (
+        code === "over_email_send_rate_limit" ||
+        code === "over_request_rate_limit" ||
+        error?.status === 429 ||
+        msg.includes("rate limit")
+    ) {
+        return "Слишком много попыток. Подождите немного и попробуйте снова"
+    }
+
+    if (code === "email_address_invalid" || msg.includes("invalid email")) {
+        return "Введите корректный адрес электронной почты"
+    }
+
+    if (msg.includes("database error saving new user")) {
+        return "Ошибка базы данных при создании профиля пользователя (проверьте триггер и RLS)"
+    }
+
+    return error?.message || "Ошибка регистрации"
+}
+
 const Register = () => {
     const { t } = useTranslation()
     const navigate = useNavigate()
@@ -49,11 +85,18 @@ const Register = () => {
             })
 
             if (error) {
-                toast.error(error.message || "Ошибка регистрации")
+                toast.error(formatSignUpError(error))
                 return
             }
 
-            if (data.session) {
+            // When Confirm Email is enabled, Supabase returns a user with empty identities for an existing email
+            if (data?.user && Array.isArray(data.user.identities) && data.user.identities.length === 0) {
+                toast.error("Пользователь с таким email уже зарегистрирован")
+                return
+            }
+
+            if (data?.session) {
+                toast.success("Регистрация выполнена")
                 navigate("/", { replace: true })
             } else {
                 toast.success("Проверьте почту для подтверждения аккаунта")
