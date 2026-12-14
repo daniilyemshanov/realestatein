@@ -12,8 +12,8 @@
     overflow: hidden;
 
     background:
-        radial-gradient(circle at top left, rgba(200, 169, 110, 0.18), transparent 30%),
-        radial-gradient(circle at bottom right, rgba(200, 169, 110, 0.12), transparent 30%),
+        radial-gradient(circle at top left, rgba(200, 120, 85, 0.18), transparent 30%),
+        radial-gradient(circle at bottom right, rgba(200, 120, 85, 0.12), transparent 30%),
         var(--black);
 }
 
@@ -42,7 +42,7 @@
     width: 250px;
     height: 250px;
 
-    background: #a855f7;
+    background: var(--accent);
 
     bottom: -100px;
     right: -100px;
@@ -92,7 +92,7 @@
     backdrop-filter: blur(20px);
 
     box-shadow:
-        0 0 40px rgba(200, 169, 110, 0.15);
+        0 0 40px rgba(200, 120, 85, 0.15);
 }
 
 .form h2 {
@@ -125,7 +125,7 @@
     border-color: var(--violet);
 
     box-shadow:
-        0 0 15px rgba(200, 169, 110, 0.3);
+        0 0 15px rgba(200, 120, 85, 0.3);
 }
 
 .form input::placeholder {
@@ -149,7 +149,7 @@
     transition: 0.3s;
 
     box-shadow:
-        0 10px 30px rgba(200, 169, 110, 0.4);
+        0 10px 30px rgba(200, 120, 85, 0.4);
 }
 
 .form>button:hover {

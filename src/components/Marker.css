@@ -27,7 +27,7 @@
         translate(-50%, -50%) rotate(-45deg);
 
     box-shadow:
-        0 0 25px rgba(200, 169, 110, .7),
+        0 0 25px rgba(200, 120, 85, .7),
         0 10px 25px rgba(0, 0, 0, .25);
 
     border: 3px solid white;
@@ -58,7 +58,7 @@
     width: 22px;
     height: 22px;
 
-    background: rgba(200, 169, 110, .25);
+    background: rgba(200, 120, 85, .25);
 
     border-radius: 50%;
 
@@ -79,4 +79,35 @@
 .leaflet-routing-container {
     display: none !important;
 }
+
+.leaflet-control-zoom {
+    border: 1px solid var(--accent-border) !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(13, 23, 21, 0.25) !important;
+}
+
+.leaflet-control-zoom a {
+    background-color: var(--card) !important;
+    color: var(--white) !important;
+    border-bottom: 1px solid var(--border) !important;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.leaflet-control-zoom a:hover {
+    background-color: var(--accent) !important;
+    color: var(--on-accent) !important;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+    background: var(--card) !important;
+    color: var(--white) !important;
+    border: 1px solid var(--accent-border);
+}
+
+.leaflet-popup-close-button {
+    color: var(--accent) !important;
+}
+
 

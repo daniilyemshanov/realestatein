@@ -1,24 +1,25 @@
 :root {
-  /* Luxury Graphite & Slate Surfaces (Dark Mode) */
-  --black: #0F1115;
-  --dark-gray: #161920;
-  --card: #1B1F27;
-  --card-elevated: #222731;
-  --border: #2B303B;
+  /* Deep Architectural Emerald & Slate Surfaces (Dark Mode) */
+  --black: #0D1715;
+  --dark-gray: #14221F;
+  --card: #14221F;
+  --card-elevated: #1B2D29;
+  --border: rgba(216, 226, 222, 0.12);
 
-  /* Warm Alabaster & Slate Typography */
-  --white: #F5F3EE;
-  --gray: #9CA3AF;
+  /* Crisp Mist & Sage Typography */
+  --white: #F2F5F4;
+  --gray: #9FB0AA;
 
-  /* Warm Champagne Gold & Sand Accents */
-  --violet: #C8A96E;
-  --violet-light: #DFC48C;
-  --accent: #C8A96E;
-  --accent-dark: #A3844A;
-  --on-accent: #14161B;
-  --accent-soft: rgba(200, 169, 110, 0.12);
-  --accent-border: rgba(200, 169, 110, 0.35);
-  --brand-gradient: linear-gradient(135deg, #C8A96E 0%, #DFC48C 100%);
+  /* Architectural Terracotta Accents */
+  --violet: #C87855;
+  --violet-light: #D88A68;
+  --accent: #C87855;
+  --accent-hover: #D88A68;
+  --accent-dark: #A85E3E;
+  --on-accent: #111615;
+  --accent-soft: rgba(200, 120, 85, 0.14);
+  --accent-border: rgba(200, 120, 85, 0.36);
+  --brand-gradient: linear-gradient(135deg, #C87855 0%, #D88A68 100%);
 
   /* Typography */
   --font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
@@ -29,34 +30,35 @@
   --radius-md: 14px;
   --radius-lg: 20px;
 
-  --shadow-card: 0 24px 48px -20px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(200, 169, 110, 0.18);
-  --shadow-btn: 0 12px 28px rgba(200, 169, 110, 0.28);
+  --shadow-card: 0 24px 48px -20px rgba(4, 10, 9, 0.72), 0 0 0 1px rgba(200, 120, 85, 0.2);
+  --shadow-btn: 0 12px 28px rgba(200, 120, 85, 0.28);
 }
 
 .whiteMode {
   /* Warm Limestone & Architectural White (Light Mode) */
-  --black: #F8F6F1;
+  --black: #F6F4EF;
   --dark-gray: #EFECE4;
   --card: #FFFFFF;
-  --card-elevated: #F4F1EA;
-  --border: #E2DDD3;
+  --card-elevated: #EFECE4;
+  --border: rgba(22, 32, 30, 0.12);
 
-  /* Deep Charcoal Ink & Readable Slate */
-  --white: #181A1F;
-  --gray: #5A5F69;
+  /* Deep Forest Ink & Sage Slate */
+  --white: #16201E;
+  --gray: #52635E;
 
-  /* Rich Antique Gold for High Light-Mode Contrast */
-  --violet: #9A7738;
-  --violet-light: #B89352;
-  --accent: #9A7738;
-  --accent-dark: #7D5E28;
-  --on-accent: #14161B;
-  --accent-soft: rgba(154, 119, 56, 0.10);
-  --accent-border: rgba(154, 119, 56, 0.35);
-  --brand-gradient: linear-gradient(135deg, #C8A96E 0%, #DFC48C 100%);
+  /* Rich Terracotta for High Light-Mode Contrast */
+  --violet: #B25E3B;
+  --violet-light: #9C4F2F;
+  --accent: #B25E3B;
+  --accent-hover: #9C4F2F;
+  --accent-dark: #9C4F2F;
+  --on-accent: #FFFFFF;
+  --accent-soft: rgba(178, 94, 59, 0.10);
+  --accent-border: rgba(178, 94, 59, 0.35);
+  --brand-gradient: linear-gradient(135deg, #B25E3B 0%, #9C4F2F 100%);
 
-  --shadow-card: 0 20px 40px -18px rgba(24, 26, 31, 0.14), 0 0 0 1px rgba(154, 119, 56, 0.22);
-  --shadow-btn: 0 10px 24px rgba(154, 119, 56, 0.22);
+  --shadow-card: 0 20px 40px -18px rgba(22, 32, 30, 0.14), 0 0 0 1px rgba(178, 94, 59, 0.22);
+  --shadow-btn: 0 10px 24px rgba(178, 94, 59, 0.24);
 }
 
 * {

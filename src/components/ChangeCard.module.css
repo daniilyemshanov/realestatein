@@ -85,7 +85,7 @@
 .textarea:focus {
   border-color: var(--accent);
 
-  box-shadow: 0 0 15px rgba(200, 169, 110, 0.25);
+  box-shadow: 0 0 15px rgba(200, 120, 85, 0.25);
 }
 
 .textarea {
@@ -121,7 +121,7 @@
 
   background: var(--violet-light);
 
-  box-shadow: 0 10px 30px rgba(200, 169, 110, 0.4);
+  box-shadow: 0 10px 30px rgba(200, 120, 85, 0.4);
 }
 
 .cards {

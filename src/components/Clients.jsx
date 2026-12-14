@@ -209,7 +209,7 @@ const Clients = () => {
                                     y: -15,
                                     scale: 1.03,
                                     rotateY: 4,
-                                    boxShadow: "0 20px 60px rgba(112,59,247,0.35)"
+                                    boxShadow: "0 20px 60px rgba(200, 120, 85, 0.35)"
                                 }}
                             >
 

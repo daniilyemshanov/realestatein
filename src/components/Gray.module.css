@@ -19,7 +19,7 @@
         width: 300px;
         height: 120px;
 
-        background: rgba(200, 169, 110, 0.12);
+        background: rgba(200, 120, 85, 0.12);
 
         filter: blur(80px);
 
@@ -81,7 +81,7 @@
 
                     transform: translateY(-2px);
 
-                    text-shadow: 0 0 10px rgba(200, 169, 110, 0.5);
+                    text-shadow: 0 0 10px rgba(200, 120, 85, 0.5);
                 }
 
                 &:hover::after {
@@ -107,7 +107,7 @@
                 &:hover {
                     transform: translateY(-5px) scale(1.08);
 
-                    filter: drop-shadow(0 0 12px rgba(200, 169, 110, 0.5));
+                    filter: drop-shadow(0 0 12px rgba(200, 120, 85, 0.5));
                 }
 
                 img {
@@ -128,16 +128,16 @@
 .whiteMode {
 
     .gray {
-        background: #fff;
+        background: var(--card);
 
-        border-top: 1px solid #e7e7e7;
+        border-top: 1px solid var(--border);
 
         .texts {
 
             .text {
 
                 h1 {
-                    color: #141414;
+                    color: var(--white);
 
                     &:hover {
                         color: var(--accent);

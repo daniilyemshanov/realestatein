@@ -53,13 +53,13 @@
         &:hover {
             transform: translateY(-6px);
 
-            border-color: rgba(112,59,247,.22);
+            border-color: rgba(200, 120, 85, .24);
 
             background:
                 linear-gradient(
                     180deg,
                     var(--card),
-                    rgba(112,59,247,.03)
+                    rgba(200, 120, 85, .04)
                 );
 
             box-shadow:

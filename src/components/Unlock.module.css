@@ -79,8 +79,8 @@
             border-color: var(--violet);
 
             box-shadow:
-                0 10px 40px rgba(200, 169, 110, 0.18),
-                inset 0 0 30px rgba(200, 169, 110, 0.06);
+                0 10px 40px rgba(200, 120, 85, 0.18),
+                inset 0 0 30px rgba(200, 120, 85, 0.06);
         }
 
         .logo {
@@ -132,7 +132,7 @@
         position: relative;
         overflow: hidden;
 
-        border: 1px solid rgba(200, 169, 110, 0.3);
+        border: 1px solid rgba(200, 120, 85, 0.3);
 
         background:
             linear-gradient(
@@ -152,7 +152,7 @@
             transform: scale(1.01);
 
             box-shadow:
-                0 0 60px rgba(200, 169, 110, 0.2);
+                0 0 60px rgba(200, 120, 85, 0.2);
         }
 
         &::before {
@@ -237,14 +237,14 @@
                 backdrop-filter: blur(10px);
 
                 &:hover {
-                    color: #9d7cff;
+                    color: var(--violet-light);
 
                     transform: translateY(-6px);
 
                     border-color: var(--violet);
 
                     box-shadow:
-                        0 0 25px rgba(200, 169, 110, 0.4);
+                        0 0 25px rgba(200, 120, 85, 0.4);
                 }
 
                 @media (max-width:576px) {

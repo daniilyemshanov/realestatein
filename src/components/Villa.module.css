@@ -11,10 +11,10 @@
 
         background:
             radial-gradient(circle at top left,
-                rgba(200, 169, 110, 0.10),
+                rgba(200, 120, 85, 0.10),
                 transparent 35%),
             radial-gradient(circle at bottom right,
-                rgba(200, 169, 110, 0.06),
+                rgba(200, 120, 85, 0.06),
                 transparent 30%);
 
         z-index: 0;
@@ -93,7 +93,7 @@
                 width: 180px;
                 height: 180px;
 
-                background: rgba(200, 169, 110, 0.08);
+                background: rgba(200, 120, 85, 0.08);
 
                 border-radius: 50%;
 
@@ -111,7 +111,7 @@
                 border-color: var(--violet);
 
                 box-shadow:
-                    0 0 35px rgba(200, 169, 110, 0.14),
+                    0 0 35px rgba(200, 120, 85, 0.14),
                     0 20px 40px rgba(0, 0, 0, 0.12);
             }
 

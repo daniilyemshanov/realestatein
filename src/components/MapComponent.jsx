@@ -93,7 +93,7 @@ function Routing({ selected }) {
                 lineOptions: {
                     styles: [
                         {
-                            color: '#C8A96E',
+                            color: '#C87855',
                             weight: 6,
                             opacity: 1
                         }
