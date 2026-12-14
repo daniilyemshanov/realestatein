@@ -26,6 +26,9 @@ const CreateCard = () => {
     const file = data.image[0];
 
     const imageUrl = await uploadImage(file);
+    if (!imageUrl) {
+      return;
+    }
 
     const newCard = {
 
@@ -65,9 +68,11 @@ const CreateCard = () => {
       link: data.link,
     };
 
-    await createCard(newCard);
+    const created = await createCard(newCard);
 
-    reset();
+    if (created) {
+      reset();
+    }
   };
 
   return (

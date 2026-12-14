@@ -1,72 +1,140 @@
-import { supabase } from "./supabase";
 import { supabaseProperties, PROPERTIES_TABLE } from "./supabaseProperties";
-import { createContext, useEffect, useState } from "react";
+import { createContext, useCallback, useEffect, useState } from "react";
 import { toast } from "react-toastify";
+import { sanitizeImageUrl, sanitizeInternalLink } from "./utils/urlSafety";
 
 export const MyContext = createContext();
 
+const ALLOWED_IMAGE_TYPES = new Set([
+    "image/jpeg",
+    "image/png",
+    "image/webp",
+    "image/avif",
+]);
+const MAX_IMAGE_BYTES = 5 * 1024 * 1024; // 5 MB
+
 export const MyProvider = ({ children }) => {
     const [isBurger, setIsBurger] = useState(false);
-
     const handleBurger = () => setIsBurger((prev) => !prev);
-    const [properties, setCards] = useState([]);
 
+    const [properties, setCards] = useState([]);
     const [cardId, setCardId] = useState(null);
 
+    const [user, setUser] = useState(null);
     const [isAdmin, setIsAdmin] = useState(false);
+    const [sessionLoaded, setSessionLoaded] = useState(false);
+    const [roleLoaded, setRoleLoaded] = useState(false);
 
-    const adminPassword = "935391813";
-
-
-    useEffect(() => {
-
-        const savedAdmin =
-            sessionStorage.getItem("isAdmin");
-
-        if (savedAdmin === "true") {
-
-            setIsAdmin(true);
-
-        }
-
-    }, []);
     const [isDark, setIsDark] = useState(false);
     const handleDark = () => {
         setIsDark((prev) => !prev);
     };
 
-    const handleIsAdmin = () => {
+    // Clean up legacy insecure client-side auth flags / plaintext credentials
+    useEffect(() => {
+        try {
+            localStorage.removeItem("user");
+            localStorage.removeItem("isAuth");
+            sessionStorage.removeItem("isAdmin");
+        } catch {
+            // ignore storage errors
+        }
+    }, []);
 
-        const password = prompt("Введите пароль");
+    // Track real Supabase Auth session
+    useEffect(() => {
+        let mounted = true;
 
-        if (password === adminPassword) {
+        supabaseProperties.auth
+            .getSession()
+            .then(({ data: { session } }) => {
+                if (!mounted) return;
+                const nextUser = session?.user ?? null;
+                setUser(nextUser);
+                setSessionLoaded(true);
+                if (!nextUser) {
+                    setIsAdmin(false);
+                    setRoleLoaded(true);
+                }
+            })
+            .catch(() => {
+                if (!mounted) return;
+                setUser(null);
+                setIsAdmin(false);
+                setSessionLoaded(true);
+                setRoleLoaded(true);
+            });
 
-            setIsAdmin(true);
+        const {
+            data: { subscription },
+        } = supabaseProperties.auth.onAuthStateChange((_event, session) => {
+            if (!mounted) return;
+            const nextUser = session?.user ?? null;
+            setUser(nextUser);
+            setSessionLoaded(true);
+            if (!nextUser) {
+                setIsAdmin(false);
+                setRoleLoaded(true);
+            } else {
+                setRoleLoaded(false);
+            }
+        });
 
-            sessionStorage.setItem("isAdmin", "true");
+        return () => {
+            mounted = false;
+            subscription.unsubscribe();
+        };
+    }, []);
 
-            toast.success("Вы вошли как администратор");
+    // Verify admin role against Postgres user_roles table (protected by RLS)
+    useEffect(() => {
+        if (!sessionLoaded || !user) return;
 
-        } else {
+        let cancelled = false;
 
-            toast.error("Неверный пароль");
+        const verifyRole = async () => {
+            try {
+                const { data, error } = await supabaseProperties
+                    .from("user_roles")
+                    .select("role")
+                    .eq("user_id", user.id)
+                    .maybeSingle();
 
+                if (cancelled) return;
+                setIsAdmin(!error && data?.role === "admin");
+            } catch {
+                if (cancelled) return;
+                setIsAdmin(false);
+            } finally {
+                if (!cancelled) {
+                    setRoleLoaded(true);
+                }
+            }
+        };
+
+        verifyRole();
+
+        return () => {
+            cancelled = true;
+        };
+    }, [user, sessionLoaded]);
+
+    const authLoading = !sessionLoaded || !roleLoaded;
+
+    const signOut = async () => {
+        try {
+            const { error } = await supabaseProperties.auth.signOut();
+            if (error) throw error;
+            setUser(null);
+            setIsAdmin(false);
+            toast.success("Вы вышли из аккаунта");
+        } catch {
+            toast.error("Ошибка выхода");
         }
     };
 
-    const logoutAdmin = () => {
-
-        setIsAdmin(false);
-
-        sessionStorage.removeItem("isAdmin");
-
-        toast.success("Вы вышли из режима администратора");
-    };
-
-    const getCards = async () => {
-
+    const getCards = useCallback(async () => {
         try {
-
             const { data, error } = await supabaseProperties
                 .from(PROPERTIES_TABLE)
                 .select("*")
@@ -74,7 +142,7 @@ export const MyProvider = ({ children }) => {
 
             if (error) throw error;
 
-            const formattedData = data.map((item) => ({
+            const formattedData = (data || []).map((item) => ({
                 id: item.id,
 
                 title: {
@@ -107,30 +175,23 @@ export const MyProvider = ({ children }) => {
                     uz: item.type_uz,
                 },
 
-                image: item.image,
+                image: sanitizeImageUrl(item.image),
                 price: item.price,
-                link: item.link,
+                link: sanitizeInternalLink(item.link),
 
                 bedroomIcon: "/BACKGROUND_2.svg",
                 bathroomIcon: "/Icon.svg",
                 typeIcon: "/Icon (1).svg",
             }));
 
-            console.log(formattedData);
-
             setCards(formattedData);
-
-        } catch (error) {
-
-            console.log(error);
-
+        } catch {
             toast.error("Ошибка загрузки");
         }
-    };
-    const getCardId = async (id) => {
+    }, []);
 
+    const getCardId = useCallback(async (id) => {
         try {
-
             const { data, error } = await supabaseProperties
                 .from(PROPERTIES_TABLE)
                 .select("*")
@@ -154,7 +215,7 @@ export const MyProvider = ({ children }) => {
                     uz: data.description_uz,
                 },
 
-                image: data.image,
+                image: sanitizeImageUrl(data.image),
 
                 bedrooms: {
                     ru: data.bedrooms_ru,
@@ -175,24 +236,22 @@ export const MyProvider = ({ children }) => {
                 },
 
                 price: data.price,
-
-                link: data.link,
+                link: sanitizeInternalLink(data.link),
             };
 
             setCardId(formattedCard);
-
-        } catch (error) {
-
-            console.log(error);
-
+        } catch {
             toast.error("Карточка не найдена");
         }
-    };
+    }, []);
 
     const deleteCard = async (id) => {
+        if (!isAdmin) {
+            toast.error("Недостаточно прав");
+            return false;
+        }
 
         try {
-
             const { error } = await supabaseProperties
                 .from(PROPERTIES_TABLE)
                 .delete()
@@ -200,25 +259,27 @@ export const MyProvider = ({ children }) => {
 
             if (error) throw error;
 
-            getCards();
-
+            await getCards();
             toast.success("Карточка удалена");
-
-        } catch (error) {
-
-            console.log(error);
-
+            return true;
+        } catch {
             toast.error("Ошибка удаления");
+            return false;
         }
     };
 
     const createCard = async (data) => {
+        if (!isAdmin) {
+            toast.error("Недостаточно прав");
+            return false;
+        }
 
         try {
+            const safeLink = sanitizeInternalLink(data.link);
+            const safeImage = sanitizeImageUrl(data.image);
 
             const { error } = await supabaseProperties
                 .from(PROPERTIES_TABLE)
-
                 .insert([
                     {
                         title_ru: data.title.ru,
@@ -241,39 +302,39 @@ export const MyProvider = ({ children }) => {
                         type_en: data.type.en,
                         type_uz: data.type.uz,
 
-                        image: data.image,
-
+                        image: safeImage,
                         price: data.price,
-
-                        link: `/${data.link}`,
-                    }
+                        link: safeLink,
+                    },
                 ]);
 
             if (error) {
-                console.log(error);
-                toast.error(error.message);
-                return;
+                toast.error(error.message || "Ошибка создания");
+                return false;
             }
 
-            getCards();
-
+            await getCards();
             toast.success("Карточка создана");
-
-        } catch (error) {
-
-            console.log(error);
-
+            return true;
+        } catch {
             toast.error("Ошибка создания");
+            return false;
         }
     };
+
     const changeCard = async (data, id) => {
+        if (!isAdmin) {
+            toast.error("Недостаточно прав");
+            return false;
+        }
 
         try {
+            const safeLink = sanitizeInternalLink(data.link);
+            const safeImage = sanitizeImageUrl(data.image);
 
             const { error } = await supabaseProperties
                 .from(PROPERTIES_TABLE)
                 .update({
-
                     title_ru: data.title.ru,
                     title_en: data.title.en,
                     title_uz: data.title.uz,
@@ -294,57 +355,74 @@ export const MyProvider = ({ children }) => {
                     type_en: data.type.en,
                     type_uz: data.type.uz,
 
-                    image: data.image,
-
+                    image: safeImage,
                     price: data.price,
-
-                    link: data.link.startsWith("/")
-                        ? data.link
-                        : `/${data.link}`,
+                    link: safeLink,
                 })
                 .eq("id", id);
 
             if (error) throw error;
 
-            getCards();
-
+            await getCards();
             toast.success("Карточка обновлена");
-
-        } catch (error) {
-
-            console.log(error);
-
+            return true;
+        } catch {
             toast.error("Ошибка обновления");
+            return false;
         }
     };
+
     const uploadImage = async (file) => {
+        if (!isAdmin) {
+            toast.error("Недостаточно прав");
+            return null;
+        }
+
+        if (!file || !ALLOWED_IMAGE_TYPES.has(file.type)) {
+            toast.error("Допустимы только изображения JPG, PNG, WebP или AVIF");
+            return null;
+        }
+
+        if (file.size > MAX_IMAGE_BYTES) {
+            toast.error("Размер изображения не должен превышать 5 МБ");
+            return null;
+        }
 
         try {
+            const extMap = {
+                "image/jpeg": "jpg",
+                "image/png": "png",
+                "image/webp": "webp",
+                "image/avif": "avif",
+            };
+            const ext = extMap[file.type] || "webp";
+            const uniquePart =
+                typeof crypto !== "undefined" && crypto.randomUUID
+                    ? crypto.randomUUID()
+                    : Math.random().toString(36).slice(2, 10);
+            const fileName = `properties/${Date.now()}-${uniquePart}.${ext}`;
 
-            const fileName = `${Date.now()}-${file.name}`;
-
-            const { error } = await supabase.storage
+            const { error } = await supabaseProperties.storage
                 .from("images")
-                .upload(fileName, file);
+                .upload(fileName, file, {
+                    contentType: file.type,
+                    upsert: false,
+                });
 
             if (error) throw error;
 
-            const { data } = supabase.storage
+            const { data } = supabaseProperties.storage
                 .from("images")
                 .getPublicUrl(fileName);
 
             return data.publicUrl;
-
-        } catch (error) {
-
-            console.log(error);
-
+        } catch {
             toast.error("Ошибка загрузки картинки");
+            return null;
         }
     };
 
     return (
-
         <MyContext.Provider
             value={{
                 properties,
@@ -358,18 +436,19 @@ export const MyProvider = ({ children }) => {
                 cardId,
                 setCardId,
 
+                user,
                 isAdmin,
-                handleIsAdmin,
-                logoutAdmin,
+                authLoading,
+                signOut,
+
                 isDark,
                 handleDark,
-                isBurger, handleBurger,
+                isBurger,
+                handleBurger,
                 uploadImage,
             }}
         >
-
             {children}
-
         </MyContext.Provider>
     );
 };

@@ -26,12 +26,13 @@ import Admin from "./pages/Admin";
 import CreateCard from "./components/CreateCard";
 import ChangeCard from "./components/ChangeCard";
 import AdminCards from "./pages/AdminCards";
+import AdminRoute from "./components/AdminRoute";
 
 import ScrollToTop from "./components/ScrollToTop";
 
 const App = () => {
 
-  const { isDark, isAdmin } = useContext(MyContext);
+  const { isDark } = useContext(MyContext);
 
   useEffect(() => {
 
@@ -88,36 +89,53 @@ const App = () => {
         <Route path="/evermont" element={<Evermont />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
+
+        <Route
+          path="/admin"
+          element={
+            <AdminRoute>
+              <Admin />
+            </AdminRoute>
+          }
+        />
+
+        <Route
+          path="/admin/cards"
+          element={
+            <AdminRoute>
+              <AdminCards />
+            </AdminRoute>
+          }
+        />
+
+        <Route
+          path="/admin/createCard"
+          element={
+            <AdminRoute>
+              <CreateCard />
+            </AdminRoute>
+          }
+        />
+
+        <Route
+          path="/admin/changeCard"
+          element={
+            <AdminRoute>
+              <ChangeCard />
+            </AdminRoute>
+          }
+        />
+
+        <Route
+          path="/admin/changeCard/:id"
+          element={
+            <AdminRoute>
+              <ChangeCard />
+            </AdminRoute>
+          }
+        />
+
         <Route path="*" element={<Error />} />
-
-        {isAdmin && (
-          <>
-            <Route
-              path="/admin"
-              element={<Admin />}
-            />
-
-            <Route
-              path="/admin/cards"
-              element={<AdminCards />}
-            />
-
-            <Route
-              path="/admin/createCard"
-              element={<CreateCard />}
-            />
-
-            <Route
-              path="/admin/changeCard"
-              element={<ChangeCard />}
-            />
-
-            <Route
-              path="/admin/changeCard/:id"
-              element={<ChangeCard />}
-            />
-          </>
-        )}
 
       </Routes>
     </>

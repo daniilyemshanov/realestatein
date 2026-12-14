@@ -63,15 +63,10 @@ const Nav = () => {
         };
     }, []);
 
-    const { handleBurger, handleIsAdmin, handleDark, isDark, logoutAdmin, isAdmin } = useContext(MyContext);
+    const { handleBurger, handleDark, isDark, user, isAdmin, signOut } = useContext(MyContext);
 
-    let user = null;
-    try {
-        user = JSON.parse(localStorage.getItem("user"));
-    } catch {
-        user = null;
-    }
-    const isAuth = localStorage.getItem("isAuth");
+    const isAuth = Boolean(user);
+    const displayName = user?.user_metadata?.name || user?.email?.split("@")[0] || "";
 
     const location = useLocation();
     const navigate = useNavigate();
@@ -85,7 +80,7 @@ const Nav = () => {
     };
 
     const currentLangLabel = (i18n.language || "ru").slice(0, 2).toUpperCase();
-    const userInitial = user?.name ? user.name.trim().charAt(0).toUpperCase() : null;
+    const userInitial = displayName ? displayName.trim().charAt(0).toUpperCase() : null;
 
     return (
         <nav className={`${s.nav} ${show ? s.activeNav : s.hidden}`}>
@@ -239,7 +234,7 @@ const Nav = () => {
                                 )}
                             </span>
                             <span className={s.profileName}>
-                                {isAuth && user?.name ? user.name : t("login")}
+                                {isAuth && displayName ? displayName : t("login")}
                             </span>
                             <svg
                                 className={`${s.chevron} ${profileOpen ? s.chevronOpen : ""}`}
@@ -257,10 +252,10 @@ const Nav = () => {
                         </button>
 
                         <div className={`${s.dropdownMenu} ${s.profileMenu} ${profileOpen ? s.open : ""}`}>
-                            {isAuth && user?.name && (
+                            {isAuth && displayName && (
                                 <div className={s.profileHeader}>
                                     <span className={s.profileGreeting}>{t("hello")},</span>
-                                    <strong className={s.profileFullName}>{user.name}</strong>
+                                    <strong className={s.profileFullName}>{displayName}</strong>
                                 </div>
                             )}
 
@@ -277,36 +272,13 @@ const Nav = () => {
                                 </button>
                             )}
 
-                            {isAdmin ? (
-                                <>
-                                    <button
-                                        type="button"
-                                        className={s.menuItem}
-                                        onClick={() => {
-                                            setProfileOpen(false);
-                                            navigate("/admin");
-                                        }}
-                                    >
-                                        <span>{t("admin")}</span>
-                                    </button>
-                                    <button
-                                        type="button"
-                                        className={s.menuItem}
-                                        onClick={() => {
-                                            setProfileOpen(false);
-                                            logoutAdmin();
-                                        }}
-                                    >
-                                        <span>{t("adminLogout")}</span>
-                                    </button>
-                                </>
-                            ) : (
+                            {isAuth && isAdmin && (
                                 <button
                                     type="button"
                                     className={s.menuItem}
                                     onClick={() => {
                                         setProfileOpen(false);
-                                        handleIsAdmin();
+                                        navigate("/admin");
                                     }}
                                 >
                                     <span>{t("admin")}</span>
@@ -317,10 +289,10 @@ const Nav = () => {
                                 <button
                                     type="button"
                                     className={s.menuItemDanger}
-                                    onClick={() => {
-                                        localStorage.removeItem("isAuth");
+                                    onClick={async () => {
                                         setProfileOpen(false);
-                                        window.location.reload();
+                                        await signOut();
+                                        navigate("/");
                                     }}
                                 >
                                     <span>{t("logout")}</span>

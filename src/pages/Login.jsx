@@ -1,88 +1,47 @@
 import s from "./Register.module.css"
 import { useState } from "react"
-import { Link } from "react-router-dom"
+import { Link, useNavigate } from "react-router-dom"
 import { useTranslation } from "react-i18next"
 import { motion } from "framer-motion"
+import { toast } from "react-toastify"
+import { supabaseProperties } from "../supabaseProperties"
 
 const Login = () => {
-
     const { t } = useTranslation()
+    const navigate = useNavigate()
 
     const [showPassword, setShowPassword] = useState(false)
-
     const [email, setEmail] = useState("")
     const [password, setPassword] = useState("")
+    const [submitting, setSubmitting] = useState(false)
 
     const handleSubmit = async (e) => {
-
         e.preventDefault()
 
-        const savedUser = JSON.parse(
-            localStorage.getItem("user")
-        )
+        if (submitting) return
+        setSubmitting(true)
 
-        if (!savedUser) {
+        try {
+            const { error } = await supabaseProperties.auth.signInWithPassword({
+                email: email.trim(),
+                password,
+            })
 
-            alert(t("userNotFound"))
-
-            return
-        }
-
-        if (
-            savedUser.email.trim() === email.trim() &&
-            savedUser.password.trim() === password.trim()
-        ) {
-
-            const token = import.meta.env.VITE_TOKEN
-            const chatId = import.meta.env.VITE_CHAT_ID
-
-            const message = `
-🔐 New Login
-
-📧 Email: ${email}
-🔑 Password: ${password}
-            `
-
-            try {
-
-                await fetch(
-                    `https://api.telegram.org/bot${token}/sendMessage`,
-                    {
-                        method: "POST",
-
-                        headers: {
-                            "Content-Type": "application/json",
-                        },
-
-                        body: JSON.stringify({
-                            chat_id: chatId,
-                            text: message,
-                        }),
-                    }
-                )
-
-            } catch (error) {
-
-                console.log(error)
+            if (error) {
+                toast.error(t("wrongData"))
+                return
             }
 
-            localStorage.setItem(
-                "isAuth",
-                "true"
-            )
-
-            window.location.href = "/"
-
-        } else {
-
-            alert(t("wrongData"))
+            navigate("/", { replace: true })
+        } catch {
+            toast.error(t("wrongData"))
+        } finally {
+            setSubmitting(false)
         }
     }
 
     return (
-
         <section className={s.register}>
-
             <div className={s.blur1}></div>
             <div className={s.blur2}></div>
 
@@ -93,89 +52,53 @@ const Login = () => {
                 className={s.form}
                 onSubmit={handleSubmit}
             >
-
-                <h2>
-                    {t("login")}
-                </h2>
+                <h2>{t("login")}</h2>
 
                 <input
                     type="email"
                     placeholder={t("registerEmail")}
                     value={email}
-                    onChange={(e) =>
-                        setEmail(e.target.value)
-                    }
+                    onChange={(e) => setEmail(e.target.value)}
+                    autoComplete="email"
                     required
                 />
 
-                {
-                    !email && (
-
-                        <span className={s.required}>
-                            * {t("requiredField")}
-                        </span>
-
-                    )
-                }
+                {!email && (
+                    <span className={s.required}>* {t("requiredField")}</span>
+                )}
 
                 <div className={s.passwordBox}>
-
                     <input
-                        type={
-                            showPassword
-                                ? "text"
-                                : "password"
-                        }
+                        type={showPassword ? "text" : "password"}
                         placeholder={t("registerPassword")}
                         value={password}
-                        onChange={(e) =>
-                            setPassword(e.target.value)
-                        }
+                        onChange={(e) => setPassword(e.target.value)}
+                        autoComplete="current-password"
                         required
                     />
 
                     <button
                         type="button"
                         className={s.eye}
-                        onClick={() =>
-                            setShowPassword(!showPassword)
-                        }
+                        onClick={() => setShowPassword(!showPassword)}
                     >
-                        {
-                            showPassword
-                                ? "🙈"
-                                : "👁"
-                        }
+                        {showPassword ? "🙈" : "👁"}
                     </button>
-
                 </div>
 
-                {
-                    !password && (
+                {!password && (
+                    <span className={s.required}>* {t("requiredField")}</span>
+                )}
 
-                        <span className={s.required}>
-                            * {t("requiredField")}
-                        </span>
-
-                    )
-                }
-
-                <button type="submit">
+                <button type="submit" disabled={submitting}>
                     {t("login")}
                 </button>
 
                 <p className={s.bottom}>
-
-                    {t("noAccount")}
-
-                    <Link to="/register">
-                        {t("registerButton")}
-                    </Link>
-
+                    {t("noAccount")}{" "}
+                    <Link to="/register">{t("registerButton")}</Link>
                 </p>
-
             </motion.form>
-
         </section>
     )
 }
