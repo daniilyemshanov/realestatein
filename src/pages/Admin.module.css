@@ -16,7 +16,7 @@
 .link {
   padding: 18px 34px;
 
-  border: 1px solid #4F46E5;
+  border: 1px solid var(--accent);
   border-radius: 14px;
 
   background: #1a1a1a;
@@ -36,7 +36,7 @@
 .link:hover {
   transform: translateY(-6px);
 
-  background: #4F46E5;
+  background: var(--accent);
 
-  box-shadow: 0 10px 30px rgba(79, 70, 229, 0.4);
+  box-shadow: 0 10px 30px rgba(200, 169, 110, 0.4);
 }

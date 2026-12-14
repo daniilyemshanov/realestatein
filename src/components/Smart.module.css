@@ -47,7 +47,7 @@
 
         border-radius: 12px;
 
-        box-shadow: 0 0 0 8px rgba(79, 70, 229, 0.04);
+        box-shadow: 0 0 0 8px rgba(200, 169, 110, 0.04);
 
         display: grid;
         grid-template-columns: repeat(2, 1fr);
@@ -68,7 +68,7 @@
     }
 
     .cardd {
-        background-image: url(/public/Abstract\ Design.png);
+        background-image: url("/Abstract Design (1).webp");
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
@@ -93,7 +93,7 @@
             transform: translateY(-10px) scale(1.02);
 
             box-shadow:
-                0 15px 35px rgba(79, 70, 229, 0.2);
+                0 15px 35px rgba(200, 169, 110, 0.2);
         }
 
         h1 {
@@ -173,7 +173,7 @@
 
             background:
                 radial-gradient(circle,
-                    rgba(79, 70, 229, 0.12) 0%,
+                    rgba(200, 169, 110, 0.12) 0%,
                     transparent 70%);
 
             opacity: 0;
@@ -189,7 +189,7 @@
             border-color: var(--violet);
 
             box-shadow:
-                0 10px 30px rgba(79, 70, 229, 0.16);
+                0 10px 30px rgba(200, 169, 110, 0.16);
 
             &::before {
                 opacity: 1;

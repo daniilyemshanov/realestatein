@@ -55,18 +55,19 @@ function Routing({ selected }) {
     const routingRef = useRef(null)
 
     useEffect(() => {
-
         if (!navigator.geolocation) return
+        let cancelled = false
 
         navigator.geolocation.getCurrentPosition((position) => {
+            if (cancelled || !map) return
 
             const userLat = position.coords.latitude
             const userLng = position.coords.longitude
 
             if (routingRef.current) {
-
-                map.removeControl(routingRef.current)
-
+                try {
+                    map.removeControl(routingRef.current)
+                } catch {}
                 routingRef.current = null
             }
 
@@ -92,7 +93,7 @@ function Routing({ selected }) {
                 lineOptions: {
                     styles: [
                         {
-                            color: '#703bf7',
+                            color: '#C8A96E',
                             weight: 6,
                             opacity: 1
                         }
@@ -106,11 +107,11 @@ function Routing({ selected }) {
         })
 
         return () => {
-
+            cancelled = true
             if (routingRef.current) {
-
-                map.removeControl(routingRef.current)
-
+                try {
+                    map.removeControl(routingRef.current)
+                } catch {}
                 routingRef.current = null
             }
         }

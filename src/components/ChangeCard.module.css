@@ -83,9 +83,9 @@
 
 .inp:focus,
 .textarea:focus {
-  border-color: #4F46E5;
+  border-color: var(--accent);
 
-  box-shadow: 0 0 15px rgba(79, 70, 229, 0.25);
+  box-shadow: 0 0 15px rgba(200, 169, 110, 0.25);
 }
 
 .textarea {
@@ -100,7 +100,7 @@
 
   border-radius: 14px;
 
-  background: #4F46E5;
+  background: var(--accent);
 
   color: white;
 
@@ -119,9 +119,9 @@
 .btn:hover {
   transform: translateY(-4px);
 
-  background: #6D5BF6;
+  background: var(--violet-light);
 
-  box-shadow: 0 10px 30px rgba(79, 70, 229, 0.4);
+  box-shadow: 0 10px 30px rgba(200, 169, 110, 0.4);
 }
 
 .cards {
@@ -152,7 +152,7 @@
 }
 
 .card:hover {
-  border-color: #4F46E5;
+  border-color: var(--accent);
 
   transform: translateY(-4px);
 }
@@ -168,7 +168,7 @@
 
   border-radius: 12px;
 
-  background: #4F46E5;
+  background: var(--accent);
 
   color: white;
 
@@ -180,7 +180,7 @@
 }
 
 .card a:hover {
-  background: #6D5BF6;
+  background: var(--violet-light);
 }
 
 @media (max-width: 768px) {

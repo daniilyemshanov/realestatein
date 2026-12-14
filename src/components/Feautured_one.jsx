@@ -120,17 +120,19 @@ const Feautured = () => {
                             viewport={{
                                 amount: 0.2
                             }}
-
-                            whileHover={{
-                                y: -10
-                            }}
                         >
 
-                            <img
-                                src={item.image}
-                                alt={item.title?.[i18n.language]}
-                                className={s.image}
-                            />
+                            <div className={s.imageWrap}>
+                                <img
+                                    src={item.image || "/property-placeholder.svg"}
+                                    alt={item.title?.[i18n.language] || item.title?.ru || "Property"}
+                                    className={s.image}
+                                    onError={(e) => {
+                                        e.currentTarget.onerror = null;
+                                        e.currentTarget.src = "/property-placeholder.svg";
+                                    }}
+                                />
+                            </div>
 
                             <h2>
                                 {item.title?.[i18n.language]}

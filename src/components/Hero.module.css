@@ -66,13 +66,15 @@
         margin-left: 40px;
 
         .titl {
+            font-family: var(--font-display);
             font-weight: 600;
-            font-size: 46px;
-            line-height: 120%;
+            font-size: 54px;
+            line-height: 112%;
+            letter-spacing: -0.01em;
 
-            color: white;
+            color: #F5F3EE;
 
-            margin-bottom: 10px;
+            margin-bottom: 12px;
 
             &[data-aos] {
                 transition-duration: 1200ms !important;
@@ -143,7 +145,7 @@
 
         border-color: var(--violet);
 
-        box-shadow: 0 8px 20px rgba(79, 70, 229, 0.12);
+        box-shadow: 0 8px 20px rgba(200, 169, 110, 0.12);
     }
 }
 
@@ -155,11 +157,11 @@
 
     padding: 18px 24px;
 
-    font-weight: 500;
-    font-size: 18px;
+    font-weight: 600;
+    font-size: 16px;
     line-height: 150%;
 
-    color: white;
+    color: var(--on-accent);
 
     border-radius: 13px;
 
@@ -217,7 +219,7 @@
         border-color: var(--violet);
 
         box-shadow:
-            0 10px 30px rgba(79, 70, 229, 0.12);
+            0 10px 30px rgba(200, 169, 110, 0.12);
     }
 
     &[data-aos] {

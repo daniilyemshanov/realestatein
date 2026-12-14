@@ -1,40 +1,63 @@
 :root {
-  --dark-gray: rgb(24, 25, 32);
-  --black: rgb(13, 14, 20);
-  --white: #fff;
-  --gray: #9a9aa5;
-  --violet: #4F46E5;
-  --violet-light: #6D5BF6;
-  --accent: #7C3AED;
-  --brand-gradient: linear-gradient(135deg, #4F46E5 0%, #7C3AED 100%);
+  /* Luxury Graphite & Slate Surfaces (Dark Mode) */
+  --black: #0F1115;
+  --dark-gray: #161920;
+  --card: #1B1F27;
+  --card-elevated: #222731;
+  --border: #2B303B;
 
-  --border: #2a2b36;
-  --card: #191a23;
+  /* Warm Alabaster & Slate Typography */
+  --white: #F5F3EE;
+  --gray: #9CA3AF;
 
-  --font-family: "Plus Jakarta Sans", sans-serif;
+  /* Warm Champagne Gold & Sand Accents */
+  --violet: #C8A96E;
+  --violet-light: #DFC48C;
+  --accent: #C8A96E;
+  --accent-dark: #A3844A;
+  --on-accent: #14161B;
+  --accent-soft: rgba(200, 169, 110, 0.12);
+  --accent-border: rgba(200, 169, 110, 0.35);
+  --brand-gradient: linear-gradient(135deg, #C8A96E 0%, #DFC48C 100%);
 
+  /* Typography */
+  --font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+
+  /* Radii & Shadows */
   --radius-sm: 10px;
   --radius-md: 14px;
   --radius-lg: 20px;
 
-  --shadow-card: 0 24px 48px -20px rgba(79, 70, 229, 0.35);
-  --shadow-btn: 0 12px 28px rgba(79, 70, 229, 0.35);
+  --shadow-card: 0 24px 48px -20px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(200, 169, 110, 0.18);
+  --shadow-btn: 0 12px 28px rgba(200, 169, 110, 0.28);
 }
-
 
 .whiteMode {
-  --dark-gray: #f5f5f7;
-  --black: #ffffff;
-  --white: #12121a;
-  --gray: #6b6b76;
-  --violet: #4F46E5;
-  --violet-light: #6D5BF6;
-  --accent: #7C3AED;
+  /* Warm Limestone & Architectural White (Light Mode) */
+  --black: #F8F6F1;
+  --dark-gray: #EFECE4;
+  --card: #FFFFFF;
+  --card-elevated: #F4F1EA;
+  --border: #E2DDD3;
 
-  --border: #e6e6ee;
-  --card: #fbfbfd;
+  /* Deep Charcoal Ink & Readable Slate */
+  --white: #181A1F;
+  --gray: #5A5F69;
+
+  /* Rich Antique Gold for High Light-Mode Contrast */
+  --violet: #9A7738;
+  --violet-light: #B89352;
+  --accent: #9A7738;
+  --accent-dark: #7D5E28;
+  --on-accent: #14161B;
+  --accent-soft: rgba(154, 119, 56, 0.10);
+  --accent-border: rgba(154, 119, 56, 0.35);
+  --brand-gradient: linear-gradient(135deg, #C8A96E 0%, #DFC48C 100%);
+
+  --shadow-card: 0 20px 40px -18px rgba(24, 26, 31, 0.14), 0 0 0 1px rgba(154, 119, 56, 0.22);
+  --shadow-btn: 0 10px 24px rgba(154, 119, 56, 0.22);
 }
-
 
 * {
   box-sizing: border-box;
@@ -43,7 +66,6 @@
   border: 0;
   outline: 0;
   text-decoration: none;
-  font-family: "Plus Jakarta Sans", sans-serif;
   scroll-behavior: smooth;
   overflow-wrap: break-word;
 }
@@ -64,4 +86,37 @@ svg {
 
 body {
   background: var(--black);
+  color: var(--white);
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

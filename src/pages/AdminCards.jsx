@@ -30,7 +30,7 @@ const AdminCards = () => {
                 <div key={item.id}>
 
                     <h2>
-                        {item.title}
+                        {item.title?.ru || item.title?.en}
                     </h2>
 
                     <Link

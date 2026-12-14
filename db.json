@@ -3,7 +3,7 @@
     {
       "id": "1",
       "title": {
-        "ru": "Seaside Serenity",
+        "ru": "Вилла «Приморская тишина»",
         "en": "Seaside Serenity",
         "uz": "Seaside Serenity"
       },
@@ -37,7 +37,7 @@
     {
       "id": "2",
       "title": {
-        "ru": "Metropolitan Haven",
+        "ru": "Апартаменты «Метрополитен»",
         "en": "Metropolitan Haven",
         "uz": "Metropolitan Haven"
       },
@@ -71,7 +71,7 @@
     {
       "id": "3",
       "title": {
-        "ru": "Rustic Retreat",
+        "ru": "Коттедж «Загородное уединение»",
         "en": "Rustic Retreat",
         "uz": "Rustic Retreat"
       },
@@ -80,7 +80,7 @@
         "en": "Elegant cottage with 3 bedrooms in a gated community...",
         "uz": "Yopiq hududdagi 3 yotoqxonali elegant kottej..."
       },
-      "image": "/public/bBFiLbINwRDkUs-u8E28OZDTd1Uf4IJrwbvB06V4aPgXEWCH-kAkW6P9gN62cYl1DzJ0Ov57oodiXDECA-_BTXEsnMeuNRt7bm_gf9KJykVo0FihhLQyNIaqYvr23GKCBgEVAbUyGDgUd38Jq1QB_JQYSgCb9dKN_HE9BaCVGM3ukP7HmGS1A0t1wBUE8m7T.jpg",
+      "image": "/bBFiLbINwRDkUs-u8E28OZDTd1Uf4IJrwbvB06V4aPgXEWCH-kAkW6P9gN62cYl1DzJ0Ov57oodiXDECA-_BTXEsnMeuNRt7bm_gf9KJykVo0FihhLQyNIaqYvr23GKCBgEVAbUyGDgUd38Jq1QB_JQYSgCb9dKN_HE9BaCVGM3ukP7HmGS1A0t1wBUE8m7T.jpg",
       "bedroomIcon": "/BACKGROUND_2.svg",
       "bathroomIcon": "/Icon.svg",
       "typeIcon": "/Icon (1).svg",
@@ -105,7 +105,7 @@
     {
       "id": "4",
       "title": {
-        "ru": "Aurora Heights",
+        "ru": "Резиденция «Аврора Хайтс»",
         "en": "Aurora Heights",
         "uz": "Aurora Heights"
       },
@@ -114,7 +114,7 @@
         "en": "Luxurious modern residence with spacious interiors and city views...",
         "uz": "Keng interyer va shahar manzarasiga ega zamonaviy hashamatli rezidensiya..."
       },
-      "image": "/public/yMCjSsKWqCrfepkcufhwjyC-2BqtxqKJLxchJuNNQ4_vbhu0xchtuUk5raUx57ynmhFS-396L93KVgvVnj4-iG6xHB9BbI3ALdyrbB3LJ0qiGpbf6HpvxPaRwI_Uc4XKfNqUwJznpbX5c6rMCbksQp0-GNMVxoHWK1DSiF-Hv9hP_dkWivx2XCraq9wWmKDa.jpg",
+      "image": "/yMCjSsKWqCrfepkcufhwjyC-2BqtxqKJLxchJuNNQ4_vbhu0xchtuUk5raUx57ynmhFS-396L93KVgvVnj4-iG6xHB9BbI3ALdyrbB3LJ0qiGpbf6HpvxPaRwI_Uc4XKfNqUwJznpbX5c6rMCbksQp0-GNMVxoHWK1DSiF-Hv9hP_dkWivx2XCraq9wWmKDa.jpg",
       "bedroomIcon": "/BACKGROUND_2.svg",
       "bathroomIcon": "/Icon.svg",
       "typeIcon": "/Icon (1).svg",
@@ -139,7 +139,7 @@
     {
       "id": "5",
       "title": {
-        "ru": "Golden Crest Villas",
+        "ru": "Вилла «Золотой гребень»",
         "en": "Golden Crest Villas",
         "uz": "Golden Crest Villas"
       },
@@ -148,7 +148,7 @@
         "en": "Premium villa with a private garden and modern design...",
         "uz": "Shaxsiy bog‘ va zamonaviy dizaynga ega premium villa..."
       },
-      "image": "/public/3dwzthD7E6Tt851JMtb9FfUEQAY98jdwHpnDKUdjG3HQMlDG0BeOUAMGLssyQR3THimLepME5r-26VRaudglm3C56jD4hK8CZIQtkUL-rXX0bgeHgJ-2_EU9BYnZ1JOL02BK94UITa800n2QqzDWGOG50fOMAN3-v0qqcap6dYk.jpg",
+      "image": "/3dwzthD7E6Tt851JMtb9FfUEQAY98jdwHpnDKUdjG3HQMlDG0BeOUAMGLssyQR3THimLepME5r-26VRaudglm3C56jD4hK8CZIQtkUL-rXX0bgeHgJ-2_EU9BYnZ1JOL02BK94UITa800n2QqzDWGOG50fOMAN3-v0qqcap6dYk.jpg",
       "bedroomIcon": "/BACKGROUND_2.svg",
       "bathroomIcon": "/Icon.svg",
       "typeIcon": "/Icon (1).svg",
@@ -173,7 +173,7 @@
     {
       "id": "6",
       "title": {
-        "ru": "Velora Residence",
+        "ru": "Резиденция «Велора»",
         "en": "Velora Residence",
         "uz": "Velora Residence"
       },
@@ -182,7 +182,7 @@
         "en": "Elegant residence with smart home system and modern interior...",
         "uz": "Aqlli uy tizimi va zamonaviy interyerga ega elegant rezidensiya..."
       },
-      "image": "/public/KJ1kTCKatz_MSINlpufdRx_yYyJpY7h9FKBRj1c_WoOpxmDdiluvy2Ov6guWSn94NByGUZ19q4U5TF-XOZBLiwgourkVvF2kJAmDVn817DsA8qHB1uc_NE9RN4kEkVdUA7gZNBt73msJcfnsORQGmBUxiZ6hDYMLASSPr0vLJYRDuKLxd8cG2RY-oqLRPCqI.jpg",
+      "image": "/KJ1kTCKatz_MSINlpufdRx_yYyJpY7h9FKBRj1c_WoOpxmDdiluvy2Ov6guWSn94NByGUZ19q4U5TF-XOZBLiwgourkVvF2kJAmDVn817DsA8qHB1uc_NE9RN4kEkVdUA7gZNBt73msJcfnsORQGmBUxiZ6hDYMLASSPr0vLJYRDuKLxd8cG2RY-oqLRPCqI.jpg",
       "bedroomIcon": "/BACKGROUND_2.svg",
       "bathroomIcon": "/Icon.svg",
       "typeIcon": "/Icon (1).svg",
@@ -207,7 +207,7 @@
     {
       "id": "7",
       "title": {
-        "ru": "Skyline Haven",
+        "ru": "Пентхаус «Скайлайн Хейвен»",
         "en": "Skyline Haven",
         "uz": "Skyline Haven"
       },
@@ -216,7 +216,7 @@
         "en": "Luxury penthouse with panoramic views and modern architecture...",
         "uz": "Panoramali manzara va zamonaviy arxitekturaga ega hashamatli pentxaus..."
       },
-      "image": "/public/0mY7023lnW3EflXUpktBHxeD-lAzcp8QukN_QumjVIZJ8BpF2OxpdhFu_1ks1jluOLAtdp3NnIF6gLKnBoiaQ1wuIl8up_kdXVDZwerY5fJZu_a11O2YVdy6byuO0cC0MSp_ebzofoZj50fSz_8ImYwj11Il16L7-U3UgX6PCaMiwwpHFGNVFp-opvptBtHC.jpg",
+      "image": "/0mY7023lnW3EflXUpktBHxeD-lAzcp8QukN_QumjVIZJ8BpF2OxpdhFu_1ks1jluOLAtdp3NnIF6gLKnBoiaQ1wuIl8up_kdXVDZwerY5fJZu_a11O2YVdy6byuO0cC0MSp_ebzofoZj50fSz_8ImYwj11Il16L7-U3UgX6PCaMiwwpHFGNVFp-opvptBtHC.jpg",
       "bedroomIcon": "/BACKGROUND_2.svg",
       "bathroomIcon": "/Icon.svg",
       "typeIcon": "/Icon (1).svg",
@@ -241,7 +241,7 @@
     {
       "id": "8",
       "title": {
-        "ru": "Evermont Estates",
+        "ru": "Усадьба «Эвермонт»",
         "en": "Evermont Estates",
         "uz": "Evermont Estates"
       },
@@ -250,7 +250,7 @@
         "en": "Stylish family home in a quiet premium neighborhood...",
         "uz": "Tinch premium hududdagi zamonaviy oilaviy uy..."
       },
-      "image": "/public/tKuaCyJiwpbnxLIqMvZ30nBTcGRGiDJzUBKdolLTvovmRcDZDXFSeSIJWo3IGzatFuAr-aJsTjTTg1kBH1SKJFuaJNESKsBkPp-sgKxl02N4qPng4N1t3a6_yMqu-5E2D97Lg8jEdhjydS48zydsEQRExYkosaT9ROchTrtr4AfYyswo8Aq88S_dkvG9U53Y.jpg",
+      "image": "/tKuaCyJiwpbnxLIqMvZ30nBTcGRGiDJzUBKdolLTvovmRcDZDXFSeSIJWo3IGzatFuAr-aJsTjTTg1kBH1SKJFuaJNESKsBkPp-sgKxl02N4qPng4N1t3a6_yMqu-5E2D97Lg8jEdhjydS48zydsEQRExYkosaT9ROchTrtr4AfYyswo8Aq88S_dkvG9U53Y.jpg",
       "bedroomIcon": "/BACKGROUND_2.svg",
       "bathroomIcon": "/Icon.svg",
       "typeIcon": "/Icon (1).svg",
